@@ -1,0 +1,26 @@
+{
+  "id": "conv-1795913221177-4pmj8f12f",
+  "providerId": "codex",
+  "title": "筛选高数110题并保留原笔记生成精简训练文件",
+  "titleGenerationStatus": "success",
+  "createdAt": 1795913221178,
+  "updatedAt": 1795914043469,
+  "lastResponseAt": 1795914043469,
+  "sessionId": "01a224c5-056c-78b0-99c2-526d89b62292",
+  "providerState": {
+    "threadId": "01a224c5-056c-78b0-99c2-526d89b62292",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\11\\29\\rollout-2026-11-29T08-47-06-01a224c5-056c-78b0-99c2-526d89b62292.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/201.数学/05思维课做题记录/高数薄弱专题-归类.md",
+  "usage": {
+    "inputTokens": 109674,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 109568,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 109674,
+    "percentage": 9,
+    "model": "gpt-6.1-sol"
+  }
+}
