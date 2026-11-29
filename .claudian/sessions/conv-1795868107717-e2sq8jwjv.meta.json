@@ -1,0 +1,26 @@
+{
+  "id": "conv-1795868107717-e2sq8jwjv",
+  "providerId": "codex",
+  "title": "制定针对作文高频错误的系统训练方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1795868107719,
+  "updatedAt": 1795870296573,
+  "lastResponseAt": 1795870296573,
+  "sessionId": "01a22214-b4f2-72e0-8cf8-4e40ec615246",
+  "providerState": {
+    "threadId": "01a22214-b4f2-72e0-8cf8-4e40ec615246",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\11\\28\\rollout-2026-11-28T20-15-17-01a22214-b4f2-72e0-8cf8-4e40ec615246.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文表达修改记录.md",
+  "usage": {
+    "inputTokens": 83639,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 83584,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 83639,
+    "percentage": 7,
+    "model": "gpt-6.1-sol"
+  }
+}
