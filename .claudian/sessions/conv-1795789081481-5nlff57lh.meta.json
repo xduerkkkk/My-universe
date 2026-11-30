@@ -4,8 +4,8 @@
   "title": "制定考研英语20天分题型盲点靶向训练计划",
   "titleGenerationStatus": "success",
   "createdAt": 1795789081481,
-  "updatedAt": 1795958059001,
-  "lastResponseAt": 1795958059001,
+  "updatedAt": 1796032462241,
+  "lastResponseAt": 1796032462241,
   "sessionId": "01a21d5e-ccff-7641-93a9-ad385559b22f",
   "providerState": {
     "threadId": "01a21d5e-ccff-7641-93a9-ad385559b22f",
@@ -13,13 +13,13 @@
     "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
   },
   "usage": {
-    "inputTokens": 183464,
+    "inputTokens": 229222,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 183424,
+    "cacheReadInputTokens": 229120,
     "contextWindow": 1216000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 183464,
-    "percentage": 15,
+    "contextTokens": 229222,
+    "percentage": 19,
     "model": "gpt-6.1-sol"
   }
 }
