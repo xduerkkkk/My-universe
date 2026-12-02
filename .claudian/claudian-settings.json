@@ -1,9 +1,9 @@
 {
   "userName": "KK",
   "permissionMode": "yolo",
-  "model": "opus[1m]",
-  "thinkingBudget": "medium",
-  "effortLevel": "high",
+  "model": "sonnet[1m]",
+  "thinkingBudget": "low",
+  "effortLevel": "medium",
   "serviceTier": "default",
   "enableAutoTitleGeneration": true,
   "titleGenerationModel": "",
@@ -34,7 +34,7 @@
       "enableOpus1M": true,
       "enableSonnet1M": true,
       "customModels": "",
-      "lastModel": "opus[1m]",
+      "lastModel": "sonnet[1m]",
       "environmentVariables": "",
       "environmentHash": ""
     },
@@ -68,18 +68,18 @@
   },
   "settingsProvider": "claude",
   "savedProviderModel": {
-    "claude": "opus[1m]",
+    "claude": "sonnet[1m]",
     "codex": "gpt-6.1-sol"
   },
   "savedProviderEffort": {
-    "claude": "high",
+    "claude": "medium",
     "codex": "high"
   },
   "savedProviderServiceTier": {
     "codex": "fast"
   },
   "savedProviderThinkingBudget": {
-    "claude": "medium",
+    "claude": "low",
     "codex": "medium"
   },
   "savedProviderPermissionMode": {
