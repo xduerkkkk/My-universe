@@ -4,11 +4,13 @@
   "title": "阅读2",
   "titleGenerationStatus": "failed",
   "createdAt": 1795779492366,
-  "updatedAt": 1795849220244,
+  "updatedAt": 1796299457813,
   "lastResponseAt": 1795791207763,
   "sessionId": "02842a6f-332d-44e0-9bea-646cc4c6840b",
   "providerState": {
-    "providerSessionId": "02842a6f-332d-44e0-9bea-646cc4c6840b"
+    "threadId": "02842a6f-332d-44e0-9bea-646cc4c6840b",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\11\\27\\rollout-2026-11-27T22-18-06-01a21d5e-ccff-7641-93a9-ad385559b22f.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
   },
   "usage": {
     "model": "opus[1m]",
