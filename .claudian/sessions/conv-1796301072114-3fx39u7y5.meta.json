@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796301072114-3fx39u7y5",
+  "providerId": "codex",
+  "title": "优化考研英语阅读材料，控制300～380词并确保行文自然连贯",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796301072114,
+  "updatedAt": 1796301676806,
+  "lastResponseAt": 1796301676806,
+  "sessionId": "01a23be3-27dd-7b01-b45d-1efb5609d44d",
+  "providerState": {
+    "threadId": "01a23be3-27dd-7b01-b45d-1efb5609d44d",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\03\\rollout-2026-12-03T20-31-17-01a23be3-27dd-7b01-b45d-1efb5609d44d.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/200.英语积累/02外刊/外刊阅读靶场-冲刺10篇.md",
+  "usage": {
+    "inputTokens": 46178,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 46080,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 46178,
+    "percentage": 4,
+    "model": "gpt-6.1-sol"
+  }
+}
