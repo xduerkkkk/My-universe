@@ -134,23 +134,9 @@
               "icon": "lucide-file",
               "title": "高数薄弱专题-筛选训练与原笔记"
             }
-          },
-          {
-            "id": "556e375da71991ce",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/OS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "OS"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -236,12 +222,11 @@
               "title": "LastOverCOme"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 280.2115478515625
+    "width": 329.6884765625
   },
   "right": {
     "id": "cd5b59e525c8c47a",
@@ -257,7 +242,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学杜绝粗心.md",
+                "file": "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408 杜绝粗心.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -354,12 +339,11 @@
               "title": "统计"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 386.1153564453125
+    "width": 320.392333984375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -384,9 +368,27 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "3682a8a8364fef4a",
+  "active": "c3d067660b2b42ee",
   "lastOpenFiles": [
+    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学杜绝粗心.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/08算法题/03算法题模板-基础例题与讲解.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408 杜绝粗心.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/01计算机记忆.md",
+    "2.知识库/20.North_star_ZJU/201.数学/05思维课做题记录/高数薄弱专题-筛选训练与原笔记.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/02外刊/外刊词句-冲刺卡点快测.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/范文分段对照与词汇短语句子反错大全.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文20天易错与表达训练.md",
+    "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md",
     "2.知识库/20.North_star_ZJU/LastOverCOme.md",
+    "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划-12月5日重排前备份.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文表达修改记录.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/06冲刺靶向-新题型与完型进阶01.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/05冲刺靶向-翻译埋雷练.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/05冲刺靶向-翻译埋雷练-校订说明.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/02外刊/外刊阅读靶场-冲刺10篇.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/08算法题/练习题/算法分类训练-02-L链表.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/08算法题/练习题/算法分类训练-03-T树与递归.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/OS.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/03操作系统/01进程与线程/03强化课--PV操作整理版.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/03操作系统/01进程与线程/03强化课--PV操作.md",
@@ -397,28 +399,10 @@
     "_attachments/image/Pasted image 20261205094153.jpeg",
     "_attachments/image/Pasted image 20261205093658.jpeg",
     "_attachments/image/Pasted image 20261205092752.jpeg",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/薄弱点/互斥代码分析例子.md",
     "_attachments/image/Pasted image 20261205092134.jpeg",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/薄弱点/04OS进程状态转换时发生的事.md",
     "_attachments/image/Pasted image 20261205091623.jpeg",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/最后四模.md",
     "_attachments/image/Pasted image 20261205091201.jpeg",
     "_attachments/image/Pasted image 20261205091037.jpeg",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
-    "2.知识库/20.North_star_ZJU/203.政治/史纲十天理解复习/自己梳理.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/认识论.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/辩证法.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/练习题.md",
-    "2.知识库/20.North_star_ZJU/201.数学/05思维课做题记录/线代薄弱专题-随机训练.md",
-    "2.知识库/20.North_star_ZJU/201.数学/05思维课做题记录/高数薄弱专题-筛选训练与原笔记.md",
-    "2.知识库/20.North_star_ZJU/201.数学/05思维课做题记录/高数薄弱专题-随机训练.md",
-    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/大作文模板.md",
-    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/范文分段对照与词汇短语句子反错大全.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/08算法题/练习题/算法分类训练-02-L链表.md",
-    "2.知识库/20.North_star_ZJU/201.数学/05思维课做题记录/概率薄弱专题-随机训练.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/唯物史观.md",
-    "2.知识库/20.North_star_ZJU/203.政治/模拟题，习题/模拟题.md",
-    "2.知识库/20.North_star_ZJU/203.政治/模拟题，习题/会议，著作，土地专题.md",
     "_attachments/image/Pasted image 20261203210806.jpeg",
     "_attachments/image/Pasted image 20261203210348.jpeg",
     "_attachments/image/Pasted image 20261203194614.jpeg",
