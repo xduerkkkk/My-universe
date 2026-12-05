@@ -4,8 +4,8 @@
   "title": "评估参加学校全真模拟考的必要性",
   "titleGenerationStatus": "success",
   "createdAt": 1796209373650,
-  "updatedAt": 1796298900457,
-  "lastResponseAt": 1796209517265,
+  "updatedAt": 1796441540883,
+  "lastResponseAt": 1796441540883,
   "sessionId": "01a2366c-47b4-78e3-b474-d0f883b9c521",
   "providerState": {
     "threadId": "01a2366c-47b4-78e3-b474-d0f883b9c521",
@@ -13,12 +13,12 @@
     "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
   },
   "usage": {
-    "inputTokens": 20156,
+    "inputTokens": 21876,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 16896,
+    "cacheReadInputTokens": 21760,
     "contextWindow": 1216000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 20156,
+    "contextTokens": 21876,
     "percentage": 2,
     "model": "gpt-6.1-sol"
   }

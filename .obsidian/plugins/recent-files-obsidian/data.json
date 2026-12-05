@@ -1,6 +1,62 @@
 {
   "recentFiles": [
     {
+      "basename": "数学杜绝粗心",
+      "path": "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学杜绝粗心.md"
+    },
+    {
+      "basename": "LastOverCOme",
+      "path": "2.知识库/20.North_star_ZJU/LastOverCOme.md"
+    },
+    {
+      "basename": "OS",
+      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/OS.md"
+    },
+    {
+      "basename": "03强化课--PV操作整理版",
+      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/03操作系统/01进程与线程/03强化课--PV操作整理版.md"
+    },
+    {
+      "basename": "03强化课--PV操作",
+      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/03操作系统/01进程与线程/03强化课--PV操作.md"
+    },
+    {
+      "basename": "CN",
+      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/CN.md"
+    },
+    {
+      "basename": "DS",
+      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/DS.md"
+    },
+    {
+      "basename": "CO",
+      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/CO.md"
+    },
+    {
+      "basename": "模糊卡片",
+      "path": "2.知识库/20.North_star_ZJU/模糊卡片.md"
+    },
+    {
+      "basename": "互斥代码分析例子",
+      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/薄弱点/互斥代码分析例子.md"
+    },
+    {
+      "basename": "04OS进程状态转换时发生的事",
+      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/薄弱点/04OS进程状态转换时发生的事.md"
+    },
+    {
+      "basename": "最后四模",
+      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/最后四模.md"
+    },
+    {
+      "basename": "408每日主动回忆-全量卡片",
+      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md"
+    },
+    {
+      "basename": "自己梳理",
+      "path": "2.知识库/20.North_star_ZJU/203.政治/史纲十天理解复习/自己梳理.md"
+    },
+    {
       "basename": "认识论",
       "path": "2.知识库/20.North_star_ZJU/203.政治/分析题/认识论.md"
     },
@@ -35,10 +91,6 @@
     {
       "basename": "算法分类训练-02-L链表",
       "path": "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/08算法题/练习题/算法分类训练-02-L链表.md"
-    },
-    {
-      "basename": "最后四模",
-      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/最后四模.md"
     },
     {
       "basename": "概率薄弱专题-随机训练",
@@ -145,60 +197,8 @@
       "path": "2.知识库/20.North_star_ZJU/202.计算机知识/06计算机网络/04传输层/书籍勘察.md"
     },
     {
-      "basename": "408每日主动回忆-全量卡片",
-      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md"
-    },
-    {
       "basename": "408每日主动回忆-方案与小样",
       "path": "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-方案与小样.md"
-    },
-    {
-      "basename": "当前冲刺规划",
-      "path": "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md"
-    },
-    {
-      "basename": "00真题笔记21-26",
-      "path": "2.知识库/20.North_star_ZJU/203.政治/00真题笔记21-26.md"
-    },
-    {
-      "basename": "06冲刺靶向-新题型与完型进阶01",
-      "path": "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/06冲刺靶向-新题型与完型进阶01.md"
-    },
-    {
-      "basename": "05冲刺靶向-翻译埋雷练",
-      "path": "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/05冲刺靶向-翻译埋雷练.md"
-    },
-    {
-      "basename": "05冲刺靶向-翻译埋雷练-校订说明",
-      "path": "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/05冲刺靶向-翻译埋雷练-校订说明.md"
-    },
-    {
-      "basename": "自己梳理",
-      "path": "2.知识库/20.North_star_ZJU/203.政治/史纲十天理解复习/自己梳理.md"
-    },
-    {
-      "basename": "线代薄弱专题-归类",
-      "path": "2.知识库/20.North_star_ZJU/201.数学/05思维课做题记录/线代薄弱专题-归类.md"
-    },
-    {
-      "basename": "408 杜绝粗心",
-      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408 杜绝粗心.md"
-    },
-    {
-      "basename": "数学杜绝粗心",
-      "path": "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学杜绝粗心.md"
-    },
-    {
-      "basename": "作文背诵训练",
-      "path": "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文背诵训练.md"
-    },
-    {
-      "basename": "01王道笔记",
-      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/06查找/01王道笔记.md"
-    },
-    {
-      "basename": "01王道笔记",
-      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/04树/01王道笔记.md"
     }
   ],
   "omittedPaths": [
