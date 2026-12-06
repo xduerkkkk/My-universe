@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796476108958-n0njfnhta",
+  "providerId": "codex",
+  "title": "前移毕设周记一周并补写12月14日至20日周记",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796476108964,
+  "updatedAt": 1796477088421,
+  "lastResponseAt": 1796476729478,
+  "sessionId": "01a24652-0cbb-7b63-9919-2aed332f19c9",
+  "providerState": {
+    "threadId": "01a24652-0cbb-7b63-9919-2aed332f19c9",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\05\\rollout-2026-12-05T21-08-37-01a24652-0cbb-7b63-9919-2aed332f19c9.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "usage": {
+    "inputTokens": 45892,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 45440,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 45892,
+    "percentage": 4,
+    "model": "gpt-6.1-sol"
+  }
+}
