@@ -134,8 +134,23 @@
               "icon": "lucide-file",
               "title": "高数薄弱专题-筛选训练与原笔记"
             }
+          },
+          {
+            "id": "7f959fa895b50627",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2.知识库/20.North_star_ZJU/200.英语积累/03作文/大作文计划.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "大作文计划"
+            }
           }
-        ]
+        ],
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -235,12 +250,11 @@
               "title": "最后一舞"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 379.1654052734375
+    "width": 317.1346130371094
   },
   "right": {
     "id": "cd5b59e525c8c47a",
@@ -256,7 +270,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/201.数学/最后一舞.md",
+                "file": "2.知识库/20.North_star_ZJU/200.英语积累/03作文/大作文计划.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -382,10 +396,11 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "dcd962f32cab020a",
+  "active": "7f959fa895b50627",
   "lastOpenFiles": [
-    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/00数学记忆.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/大作文模板.md",
     "2.知识库/20.North_star_ZJU/201.数学/最后一舞.md",
+    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/00数学记忆.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学杜绝粗心.md",
     "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md",
     "2.知识库/20.North_star_ZJU/LastOverCOme.md",
@@ -419,7 +434,6 @@
     "2.知识库/20.North_star_ZJU/200.英语积累/03作文/训练记录/大作文1.md",
     "2.知识库/20.North_star_ZJU/200.英语积累/03作文/大作文表达.md",
     "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/06冲刺靶向-新题型与完型进阶01.md",
-    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/大作文模板.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/未命名",
     "2.知识库/20.North_star_ZJU/200.英语积累/02外刊/外刊阅读靶场-冲刺10篇.md.tmp.85628.3b0135dcba9e",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/01收敛半径.md.tmp.75780.8dd787236c72",
