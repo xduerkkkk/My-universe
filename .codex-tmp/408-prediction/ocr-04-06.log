@@ -1,0 +1,9 @@
+[06:59:30] ℹ [vision-support] 已加载: page-04.png (419.4KB)
+[06:59:30] ℹ [vision-support] 已加载: page-05.png (244.0KB)
+[06:59:30] ℹ [vision-support] 已加载: page-06.png (263.8KB)
+[06:59:30] ℹ [vision-support] 共 3 张图片
+[06:59:30] ℹ [vision-support] [1/1] Temporary-OCR-only (gemini-2.5-flash) 调用中...
+[06:59:56] ✖ [vision-support] [1/1] Temporary-OCR-only (gemini-2.5-flash) ✗ 502: error code: 502
+
+[06:59:56] ✖ [vision-support] 所有模型均失败
+[06:59:56] ✖ [vision-support] 所有识图模型均调用失败

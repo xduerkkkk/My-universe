@@ -1,0 +1,8 @@
+[06:47:31] ℹ [vision-support] 已加载: page-31.png (446.6KB)
+[06:47:31] ℹ [vision-support] 已加载: page-32.png (519.4KB)
+[06:47:31] ℹ [vision-support] 已加载: page-33.png (561.5KB)
+[06:47:31] ℹ [vision-support] 共 3 张图片
+[06:47:31] ℹ [vision-support] [1/1] RightCode-Gemini-3-Flash-Preview (gemini-3-flash-preview) 调用中...
+[06:47:32] ✖ [vision-support] [1/1] RightCode-Gemini-3-Flash-Preview (gemini-3-flash-preview) ✗ 404: {"error":"model not found"}
+[06:47:32] ✖ [vision-support] 所有模型均失败
+[06:47:32] ✖ [vision-support] 所有识图模型均调用失败

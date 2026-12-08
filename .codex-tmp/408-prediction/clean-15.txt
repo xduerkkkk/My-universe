@@ -1,0 +1,47 @@
+成组链接法
+（位图法考的最多
+但成组链接法从来没考过）
+（索引：王道第七套46题讲解，
+(模考卷46题)
+deallocate的C语言实现
+long FR[100];
+ int NFR;
+int allocate (
+void deallocate (long fredBlock)}
+int i;
+inti;
+long newBlock;
+long buf[256];
+long buf[256];
+if(NFR=100){
+NFR=NFR-1;
+buf[0]=NFR;
+newBlock=FR[NFR];
+for (i0;i<100;ii++)
+if (newBlock!=0)&&(NFR==0))(
+bufi+1}=FR[i];
+rd(newBlock, buf);
+wr (freedBlock,buf);
+NFR= buf[0]:
+NFR=0;
+for(i0;ii<100;i++)
+FR[i]=buf[i+1];
+FR[NFR]- freedBlock;
+NFR = NFR+1;
+return newblock;
+1）分别说明NFR和FR的作用是什么。(2分)
+2）若调用allocate后，返回值为0，则说明什么？(1分)
+3）buf[0]中存放的是什么？(1分)
+4）allcate调用rd函数时，执行allocate对应进程会进入什么状态？（1分）
+5）执行函数rd时最多需要进行几次磁盘I/O?(1分）
+宏内核与微内核
+（索引引：25竞成第二套os选择开头）
+缓冲区，栈、磁盘高速缓存
+无论我们在 spooling中学的缓冲区，还是线程独有的栈，
+要点：发现一个共同特点没
+还是磁盘高速缓存。本质上是
+内存中的一片区域。
+包括去年考到的内核缓冲区，本质上也是一样，例如中断方式，将I/O端口的数据读入CPU通用寄存器，然后再传入
+内核缓冲区，然后读入用户的内存空间里，例如DMA方式，DMA控制器将I/O端口的数据读入内核缓冲区
+（索引：磁盘高速缓存25wd第二套os选择28分30秒）
+考研数学评

@@ -1,0 +1,60 @@
+IMAGE 1
+机之路
+机之路
+机之路
+算机之路
+考研数学计算机之路模拟卷，交流QQ群860399544，408全程班见群公告，可咨询群主
+算机之路
+46.(本题6分)假定题45给出的文件系统空闲空间管理采用成组链接法，以下是空闲块分配函数allocate和回收函数
+deallocate的C语言实现
+long FR[100];
+考研
+考研数
+考研数
+考研数
+int NFR;
+考研数
+int allocate （
+void deallocate (long freedBlock)}
+int ii;
+int ii;
+long newBlock;
+ long buf[256];
+long buf[256];
+if(NFR==100){
+NFR=NFR-1;
+buf[O]=NFR;
+学计算机之路
+newBlock=FR[NFR];
+数学计算机之路
+for (ii=0;ii<100;ii++)
+if (newBlock!=0)&&(NFR==0)){
+buf[i+1]=FR[ii];
+考研
+考研数学计算
+考研数学计算机之路
+rd(newBlock, buf);
+wr (freedBlock,buf);
+NFR= buf[O];
+NFR=0;
+for(ii=0;ii<100;ii++)
+FR[ii]=buf[i+1];
+FR[NFR]=freedBlock;
+-X
+NFR = NFR+1;
+return newblock;
+数学计算机之路
+1）分别说明NFR 和FR的作用是什么。(2分)
+考研数学计
+考研数
+考研数学计算机之路
+考研数学计算机之路
+2）若调用allocate后，返回值为0，则说明什么？(1分)
+3）buf[0]中存放的是什么?(1分)
+4）allocate调用rd函数时，执行 allocate对应进程会进入什么状态?(1分)
+5）执行函数rd时最多需要进行几次磁盘IO？(1分)
+学计
+学计
+学计算机
+学计算机之路
+学计算机之路

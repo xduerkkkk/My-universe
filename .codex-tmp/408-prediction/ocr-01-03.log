@@ -1,0 +1,8 @@
+[06:59:30] ℹ [vision-support] 已加载: page-01.png (453.2KB)
+[06:59:30] ℹ [vision-support] 已加载: page-02.png (397.4KB)
+[06:59:30] ℹ [vision-support] 已加载: page-03.png (280.0KB)
+[06:59:30] ℹ [vision-support] 共 3 张图片
+[06:59:30] ℹ [vision-support] [1/1] Temporary-OCR-only (gemini-2.5-flash) 调用中...
+[07:01:04] ✖ [vision-support] [1/1] Temporary-OCR-only (gemini-2.5-flash) ✗ socket hang up
+[07:01:04] ✖ [vision-support] 所有模型均失败
+[07:01:04] ✖ [vision-support] 所有识图模型均调用失败

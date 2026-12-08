@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796711961013-ld7wmz48k",
+  "providerId": "codex",
+  "title": "提取408押题文档中的全部知识点",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796711961013,
+  "updatedAt": 1796715384499,
+  "lastResponseAt": 1796715384499,
+  "sessionId": "01a25460-d26d-7072-ac44-bd7f64076aba",
+  "providerState": {
+    "threadId": "01a25460-d26d-7072-ac44-bd7f64076aba",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\08\\rollout-2026-12-08T14-39-26-01a25460-d26d-7072-ac44-bd7f64076aba.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "usage": {
+    "inputTokens": 150827,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 150784,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 150827,
+    "percentage": 12,
+    "model": "gpt-6.1-sol"
+  }
+}

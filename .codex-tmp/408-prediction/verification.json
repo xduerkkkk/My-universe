@@ -1,0 +1,25 @@
+{
+  "files": [
+    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-00总览.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-01数据结构.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-02计算机组成原理.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-03操作系统.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-04计算机网络.md"
+  ],
+  "question_counts": {
+    "27 408押题整理-01数据结构.md": 6,
+    "27 408押题整理-02计算机组成原理.md": 14,
+    "27 408押题整理-03操作系统.md": 10,
+    "27 408押题整理-04计算机网络.md": 16
+  },
+  "total_characters": 40592,
+  "errors": [],
+  "source_sha256": "5b395b127069f342da56bb7b14c050ec28ff3717f088eb0fe7989eb82ee943fb",
+  "math_checks": [
+    "branch prediction 13/25,18/25",
+    "IEEE encodings",
+    "PPP escaping",
+    "802.11 350us/952us conditional model",
+    "exponent overflow 65536 cases previously passed"
+  ]
+}
