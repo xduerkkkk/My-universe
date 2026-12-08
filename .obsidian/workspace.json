@@ -136,21 +136,21 @@
             }
           },
           {
-            "id": "29fefa07af5e9d98",
+            "id": "1224620f69201257",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-04计算机网络.md",
+                "file": "2.知识库/20.North_star_ZJU/200.英语积累/02外刊/外刊阅读靶场-冲刺10篇.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "27 408押题整理-04计算机网络"
+              "title": "外刊阅读靶场-冲刺10篇"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -223,20 +223,6 @@
             }
           },
           {
-            "id": "26c2c5e8dfb0293a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/05反复做/冲刺新增好题.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "冲刺新增好题"
-            }
-          },
-          {
             "id": "3e752a0aa7ec471b",
             "type": "leaf",
             "state": {
@@ -268,7 +254,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 303.1038513183594
+    "width": 395.41156005859375
   },
   "right": {
     "id": "cd5b59e525c8c47a",
@@ -284,7 +270,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
+                "file": "2.知识库/20.North_star_ZJU/200.英语积累/02外刊/外刊阅读靶场-冲刺10篇.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -410,11 +396,24 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "d821850bab6d9ecb",
+  "active": "1224620f69201257",
   "lastOpenFiles": [
-    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-04计算机网络.md",
+    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/00数学记忆.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/02外刊/外刊阅读靶场-冲刺10篇.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/02外刊/外刊词句-冲刺卡点快测.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/05冲刺靶向-翻译埋雷练.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文20天易错与表达训练.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/范文分段对照与词汇短语句子反错大全.md",
+    "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/04完型.md",
+    "2.知识库/20.North_star_ZJU/LastOverCOme.md",
+    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/05反复做/冲刺新增好题.md",
+    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/01计算机记忆.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408 杜绝粗心.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-04计算机网络.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-03操作系统.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-01数据结构.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-02计算机组成原理.md",
@@ -433,22 +432,10 @@
     "_attachments/image/原文第08页题图.jpeg",
     "_attachments/27 408押题整理/27 408押题文档-原文.pdf",
     "_attachments/27 408押题整理",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/01计算机记忆.md",
-    "2.知识库/20.North_star_ZJU/LastOverCOme.md",
-    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
-    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/00数学记忆.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学杜绝粗心.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408 杜绝粗心.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/05反复做/计算错误.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/05反复做/初见杀.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/05反复做/思维惯性.md",
-    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/05反复做/冲刺新增好题.md",
-    "2.知识库/20.North_star_ZJU/201.数学/05思维课做题记录/卡片/奇偶项.md",
-    "2.知识库/20.North_star_ZJU/201.数学/05思维课做题记录/高数薄弱专题-筛选训练与原笔记.md",
-    "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md",
-    "2.知识库/20.North_star_ZJU/201.数学/05思维课做题记录/高数薄弱专题-随机训练.md",
-    "2.知识库/20.North_star_ZJU/201.数学/05思维课做题记录/线代薄弱专题-随机训练.md",
-    "2.知识库/20.North_star_ZJU/201.数学/05思维课做题记录/概率薄弱专题-随机训练.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/未命名",
     "2.知识库/20.North_star_ZJU/200.英语积累/02外刊/外刊阅读靶场-冲刺10篇.md.tmp.85628.3b0135dcba9e",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/01收敛半径.md.tmp.75780.8dd787236c72",

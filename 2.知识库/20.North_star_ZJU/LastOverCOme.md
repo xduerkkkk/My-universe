@@ -64,9 +64,17 @@ IO 计算/总线计算，
 
 PRIM 算法，dijkstra
 
+使用 B 树
 ## OS
 PV 操作模板与训练
 
 ## CN
-
+反码求和
 ALOHA 们
+
+
+662N4，MTU 是 1500，
+
+插 VLAN 的 Tag，插在源 MAC 地址（Source MAC）和类型字段（Type）之间。
+Access 端口，Trunk 端口
+
