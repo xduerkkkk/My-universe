@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796651486194-0m5rkws7h",
+  "providerId": "codex",
+  "title": "利用 Agent 识别并汇总微信聊天中的题目",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796651486194,
+  "updatedAt": 1796651559583,
+  "lastResponseAt": 1796651559583,
+  "sessionId": "01a250c6-0d10-7d32-a28c-8782ed709cb6",
+  "providerState": {
+    "threadId": "01a250c6-0d10-7d32-a28c-8782ed709cb6",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\07\\rollout-2026-12-07T21-51-31-01a250c6-0d10-7d32-a28c-8782ed709cb6.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "usage": {
+    "inputTokens": 20814,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 20736,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 20814,
+    "percentage": 2,
+    "model": "gpt-6.1-sol"
+  }
+}

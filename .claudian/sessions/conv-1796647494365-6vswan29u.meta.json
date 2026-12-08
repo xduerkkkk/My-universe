@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796647494365-6vswan29u",
+  "providerId": "codex",
+  "title": "查找浙大从事 memory agent 研究的导师",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796647494369,
+  "updatedAt": 1796651446399,
+  "lastResponseAt": 1796650123725,
+  "sessionId": "01a25089-2707-7992-92b2-9b41cbf5f6fa",
+  "providerState": {
+    "threadId": "01a25089-2707-7992-92b2-9b41cbf5f6fa",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\07\\rollout-2026-12-07T20-45-00-01a25089-2707-7992-92b2-9b41cbf5f6fa.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "usage": {
+    "inputTokens": 82305,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 51200,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 82305,
+    "percentage": 7,
+    "model": "gpt-6.1-sol"
+  }
+}
