@@ -10,6 +10,10 @@ are urged to do 这种词，是被动语态，老是相成主动的
 
 # 数学
 
+![[_attachments/image/Pasted image 20261208214742.jpeg]]
+
+![[_attachments/image/Pasted image 20261208214636.jpeg]]
+
 函数的绝对值可导，一定注意在函数值等于 0 的那处，导数值必须为 0
 
 合同充要条件，两者惯性指数相同
@@ -65,8 +69,17 @@ IO 计算/总线计算，
 PRIM 算法，dijkstra
 
 使用 B 树
+* **武器 1（连不等式）**：$2 \cdot \lceil m/2 \rceil^{h-1} \le N + 1 \le m^h$
+* **武器 2（底层指针向上配对）**：从 $N + 1$ 出发，逐层 $\lceil \cdot / m \rceil$ 直到出现 $1$，把除 $N+1$ 外的结果求和
 ## OS
 PV 操作模板与训练
+先 while 再检查，无法互斥，
+Peterson 的 flag 和 turn 颠倒，则无法互斥
+改成 turn 自己，不改 while（即 turn 方向改写错）无法互斥
+
+# CO
+
+Flash，小页读写，大块擦
 
 ## CN
 反码求和
