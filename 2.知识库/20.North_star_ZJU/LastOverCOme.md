@@ -10,15 +10,38 @@ are urged to do 这种词，是被动语态，老是相成主动的
 
 # 数学
 
+函数的绝对值可导，一定注意在函数值等于 0 的那处，导数值必须为 0
+
+合同充要条件，两者惯性指数相同
+
+![[_attachments/image/Pasted image 20261208112129.jpeg]]
+
+tan 的积分，-ln|cosx|
+sex 的积分，ln|secx+tanx|
+cscx 的积分，ln|cscx-cotx|
+![[_attachments/image/Pasted image 20261208105939.jpeg]]
+
+![[_attachments/image/Pasted image 20261208110240.jpeg]]
+
+![[_attachments/image/Pasted image 20261208111023.jpeg]]
+
+
+见到积分区间为 $(0, +\infty)$，被积函数含 $\ln x$ 且分母为 $1+x^2$（或 $1+x^4$ 等关于倒代换对称的结构），条件反射直接用**倒代换 $x = \frac{1}{t}$**。
+   下面这个结论直接背死，考场省 1 分钟：
+   $$\int_0^{+\infty} \frac{\ln x}{1+x^2}\,\mathrm{d}x = 0$$
+
+
 A正定充要条件，有
 存在可逆矩阵 C，使得 A=CC 转
 $A^T A$ 正定充要条件有，
 - 对任意 $x \neq 0$，有 $x^T (A^T A) x = (Ax)^T (Ax) = \Vert{}Ax\Vert{}^2 \ge 0$。
-    
 - 要想它严格 $> 0$，就必须保证 $Ax \neq 0$（即 $Ax = 0$ 只有零解），这刚好等价于 **$A$ 列满秩（$r(A) = n$）**。
 
 
 A，B 均为正交矩阵，AB 和BA 也是
+
+
+
 # 408
 
 
