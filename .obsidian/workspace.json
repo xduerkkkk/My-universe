@@ -134,9 +134,23 @@
               "icon": "lucide-file",
               "title": "数学考前逐日包-12月9日至20日"
             }
+          },
+          {
+            "id": "112e54782487df39",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-00入口.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "氧气押题自测-00入口"
+            }
           }
         ],
-        "currentTab": 7
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -241,7 +255,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 320.8269348144531
+    "width": 323.0423278808594
   },
   "right": {
     "id": "cd5b59e525c8c47a",
@@ -257,7 +271,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
+                "file": "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -383,14 +397,26 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "354355a7546c043a",
+  "active": "73acdafc598b0671",
   "lastOpenFiles": [
+    "2.知识库/20.North_star_ZJU/LastOverCOme.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
+    "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-00入口.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-02软硬件互斥与PV前面的原理.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-05计网场景与TCP_HTTP.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-04虚拟存储器与文件IO.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-03数据结构可能考的点.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-01MIPS与流水线数据通路.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/408考前押题重点与理由-氧气12.08.md",
+    "Clippings/计算机考研408考前押题直播12.08回放-就是氧气11.md",
+    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
+    "_attachments/image/88e4d4eeeb71261623d13211238bba3.jpeg",
+    "Clippings/408考前押题重点与理由-氧气12.08 1.md",
+    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
     "_attachments/image/Pasted image 20261209113832.jpeg",
     "_attachments/image/Pasted image 20261209113509.jpeg",
-    "2.知识库/20.North_star_ZJU/LastOverCOme.md",
-    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
     "_attachments/image/Pasted image 20261209103804.jpeg",
-    "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/05史纲.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/01辩证法.md",
@@ -401,26 +427,14 @@
     "2.知识库/20.North_star_ZJU/203.政治/分析题/02史纲.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/01唯物史观.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/01练习题.md",
-    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/押题卷.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/未命名.md",
     "_attachments/image/cfd3827ebebe5b6ff046bcb0b0b5c37.jpeg",
     "_attachments/image/Pasted image 20261208214742.jpeg",
     "_attachments/image/Pasted image 20261208214636.jpeg",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/最后四模.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/薄弱点/03计组Cache缺失率-标准流程熟练训练.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/薄弱点/03计组cache缺失率.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/薄弱点/03计组Cache代码缺失率-四步流程训练.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/薄弱点/03计组总线等计算题.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-01数据结构.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-03操作系统.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-02计算机组成原理.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-04计算机网络.md",
     "_attachments/27 408押题整理/原文第06页题图.png",
     "_attachments/27 408押题整理/原文第04页题图.jpeg",
     "_attachments/27 408押题整理/原文第03页题图.jpeg",
-    "_attachments/27 408押题整理/原文第02页题图.jpeg",
-    "_attachments/image/原文第25页题图.jpeg",
     "_attachments/27 408押题整理/27 408押题文档-原文.pdf",
     "_attachments/27 408押题整理",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/未命名",

@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796794850486-0dua430qw",
+  "providerId": "codex",
+  "title": "梳理押题知识点，突出可能考查的难点与押题理由",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796794850490,
+  "updatedAt": 1796800310375,
+  "lastResponseAt": 1796800310375,
+  "sessionId": "01a25951-a005-7083-b851-4efce20a8958",
+  "providerState": {
+    "threadId": "01a25951-a005-7083-b851-4efce20a8958",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\09\\rollout-2026-12-09T13-40-56-01a25951-a005-7083-b851-4efce20a8958.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "Clippings/计算机考研408考前押题直播12.08回放-就是氧气11.md",
+  "usage": {
+    "inputTokens": 116886,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 116736,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 116886,
+    "percentage": 10,
+    "model": "gpt-6.1-sol"
+  }
+}

@@ -80,25 +80,39 @@ IO 计算/总线计算，
 
 PRIM 算法，dijkstra
 
+归并排序很契合链表
+
 使用 B 树
 * **武器 1（连不等式）**：$2 \cdot \lceil m/2 \rceil^{h-1} \le N + 1 \le m^h$
 * **武器 2（底层指针向上配对）**：从 $N + 1$ 出发，逐层 $\lceil \cdot / m \rceil$ 直到出现 $1$，把除 $N+1$ 外的结果求和
+  
+
+快排 Partition 里必须是 low < high, 如果改成 while (low <= high),- 指针没有发生任何移动，导致**死循环**！;A[high] >= pivot（带等号）!
+
+
 ## OS
 PV 操作模板与训练
 先 while 再检查，无法互斥，
 Peterson 的 flag 和 turn 颠倒，则无法互斥
 改成 turn 自己，不改 while（即 turn 方向改写错）无法互斥
 
+软件实现方法全部在 while () 死循环里空转（忙等），**全部【不满足】让权等待**！（其中只有 Peterson 算法满足前三条：空闲让进、忙则等待、有限等待）。
+
+PV 操作都是记录型信号量，
 # CO
 
 Flash，小页读写，大块擦
+超标量处理器采用的是**动态多发射**，**硬件动态调度**
+**VLIW = 编译器静态调度**。
 
 ## CN
 反码求和
 ALOHA 们
 
 
-662N4，MTU 是 1500，
+IPV6，没分片，没校验和
+
+662N4，MTU 是 1500，有效载荷长度不含基本首部 40B（而 IPV4 含的）
 
 插 VLAN 的 Tag，插在源 MAC 地址（Source MAC）和类型字段（Type）之间。
 Access 端口，Trunk 端口
