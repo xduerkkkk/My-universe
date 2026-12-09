@@ -136,21 +136,21 @@
             }
           },
           {
-            "id": "112e54782487df39",
+            "id": "468f2a7d97111b4c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-00入口.md",
+                "file": "2.知识库/20.North_star_ZJU/200.英语积累/03作文/训练记录/小作文1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "氧气押题自测-00入口"
+              "title": "小作文1"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -251,7 +251,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -271,7 +271,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
+                "file": "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -397,44 +397,44 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "73acdafc598b0671",
+  "active": "ec9452feff4e7689",
   "lastOpenFiles": [
     "2.知识库/20.North_star_ZJU/LastOverCOme.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/训练记录/小作文1.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/大作文模板.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/大作文表达.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/训练记录/填血肉方法论.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/小作文背诵.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文20天易错与表达训练.md",
+    "_attachments/image/Pasted image 20261209193618.jpeg",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/小作文模板.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/大作文计划.md",
+    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/范文分段对照与词汇短语句子反错大全.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/素材积累2.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
     "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-00入口.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/08算法题/练习题/算法分类训练-03-T树与递归.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/08算法题/03算法题模板.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/08算法题/03算法题模板-基础例题与讲解.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/08算法题/练习题/算法分类训练-04-S栈与队列.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-02计算机组成原理.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-03操作系统.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-01MIPS与流水线数据通路.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-02软硬件互斥与PV前面的原理.md",
+    "_attachments/image/Pasted image 20261209160123.jpeg",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/06计算机网络/04传输层/视频勘察.md",
+    "_attachments/image/Pasted image 20261209160119.jpeg",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-00入口.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-05计网场景与TCP_HTTP.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-04虚拟存储器与文件IO.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-03数据结构可能考的点.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-01MIPS与流水线数据通路.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/408考前押题重点与理由-氧气12.08.md",
-    "Clippings/计算机考研408考前押题直播12.08回放-就是氧气11.md",
-    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
     "_attachments/image/88e4d4eeeb71261623d13211238bba3.jpeg",
-    "Clippings/408考前押题重点与理由-氧气12.08 1.md",
-    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
     "_attachments/image/Pasted image 20261209113832.jpeg",
     "_attachments/image/Pasted image 20261209113509.jpeg",
     "_attachments/image/Pasted image 20261209103804.jpeg",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/05史纲.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/01辩证法.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/04思修.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/01认识论.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/03新思想.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/02当代.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/02史纲.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/01唯物史观.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/01练习题.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/押题卷.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/09模拟卷精选/未命名.md",
     "_attachments/image/cfd3827ebebe5b6ff046bcb0b0b5c37.jpeg",
     "_attachments/image/Pasted image 20261208214742.jpeg",
     "_attachments/image/Pasted image 20261208214636.jpeg",
-    "_attachments/27 408押题整理/原文第06页题图.png",
-    "_attachments/27 408押题整理/原文第04页题图.jpeg",
-    "_attachments/27 408押题整理/原文第03页题图.jpeg",
     "_attachments/27 408押题整理/27 408押题文档-原文.pdf",
     "_attachments/27 408押题整理",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/未命名",
