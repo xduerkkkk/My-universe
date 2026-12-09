@@ -10,6 +10,18 @@ are urged to do 这种词，是被动语态，老是相成主动的
 
 # 数学
 
+
+
+>    ![[_attachments/image/Pasted image 20261109214848.jpeg]]
+>    
+>    ![[_attachments/image/Pasted image 20261109214914.jpeg]]
+
+![[_attachments/image/Pasted image 20261209103804.jpeg]]
+
+ $A_{m\times \mathbf{n}} B_{\mathbf{n}\times p} = O$，立刻写下公共维度 $n$ 控制的秩不等式：
+$$r(A) + r(B) \le n$$
+
+
 ![[_attachments/image/Pasted image 20261208214742.jpeg]]
 
 ![[_attachments/image/Pasted image 20261208214636.jpeg]]
