@@ -11,6 +11,10 @@ are urged to do 这种词，是被动语态，老是相成主动的
 # 数学
 
 
+![[_attachments/image/Pasted image 20261210114524.jpeg]]
+弧长公式
+
+
 以后只要看到级数通项里带有 **$n \cdot (\text{某式子})$** 且下限是 **$n=0$**：
 
 * 第一步条件反射先把 $n=0$ 代进去看一眼，只要不是 $\infty$，第 $0$ 项直接是 $0$，立刻把下限改成 **$n=1$**。
@@ -56,6 +60,8 @@ cscx 的积分，ln|cscx-cotx|
 ![[_attachments/image/Pasted image 20261208111023.jpeg]]
 
 
+![[_attachments/image/Pasted image 20261210113306.jpeg]]
+4
 见到积分区间为 $(0, +\infty)$，被积函数含 $\ln x$ 且分母为 $1+x^2$（或 $1+x^4$ 等关于倒代换对称的结构），条件反射直接用**倒代换 $x = \frac{1}{t}$**。
    下面这个结论直接背死，考场省 1 分钟：
    $$\int_0^{+\infty} \frac{\ln x}{1+x^2}\,\mathrm{d}x = 0$$
