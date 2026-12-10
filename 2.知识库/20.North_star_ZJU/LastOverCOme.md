@@ -91,18 +91,23 @@ A，B 均为正交矩阵，AB 和BA 也是
 
 # 408
 
+
 PV 大题，
 Cache 大题，
 IO 计算/总线计算，
 计网大题（直接用湖科大）
 代码题
 
+## 考前看
+反码求和
+ALOHA 们
+
+
+奇偶校验，CSC 校验，海明码
+成组链接，红黑树，十字链表，外排+败者树，
+dijkstra 规范流程与代码
+
 ## DS
-红黑树
-并查集
-成组链接
-十字链表
-外排+败者树
 
 树的遍历延申题
 比如中序前序，各有相邻的序列，
@@ -149,6 +154,59 @@ PRIM 算法，dijkstra
 
 ## OS
 
+
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 286" width="100%" role="img" aria-label="CPU用户态与内核态双向切换机制对比图">
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--danger, #dc2626)" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--success, #16a34a)" />
+    </marker>
+  </defs>
+
+  <text x="16" y="24" font-size="14" font-weight="bold" fill="currentColor">CPU 模式切换的两个方向：提权靠硬件自动，降权才靠特权指令</text>
+
+  
+  <rect x="270" y="42" width="200" height="42" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-width="1.5" />
+  <text x="370" y="68" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">用户态（目态）</text>
+
+  
+  <rect x="270" y="184" width="200" height="42" rx="8" fill="var(--accent, #2563eb)" fill-opacity="0.12" stroke="var(--accent, #2563eb)" stroke-width="1.6" />
+  <text x="370" y="210" font-size="14" font-weight="bold" text-anchor="middle" fill="var(--accent, #2563eb)">内核态（管态）</text>
+
+  
+  <rect x="16" y="94" width="244" height="82" rx="6" fill="var(--danger, #dc2626)" fill-opacity="0.08" stroke="var(--danger, #dc2626)" stroke-width="1.4" />
+  <text x="138" y="114" font-size="12" font-weight="bold" text-anchor="middle" fill="var(--danger, #dc2626)">提权：只能由【硬件】自动完成</text>
+  <text x="138" y="133" font-size="11" text-anchor="middle" fill="currentColor">中断 / 异常 / 陷入触发硬件隐指令</text>
+  <text x="138" y="150" font-size="11" text-anchor="middle" fill="currentColor">硬件直接置 PSW 为内核态</text>
+  <text x="138" y="167" font-size="11" font-weight="bold" text-anchor="middle" fill="var(--danger, #dc2626)">（此时在用户态，无权执行特权指令）</text>
+
+  <path d="M 270 63 L 138 63 L 138 92" fill="none" stroke="var(--danger, #dc2626)" stroke-width="1.6" marker-end="url(#arr-red)" />
+  <path d="M 138 176 L 138 205 L 268 205" fill="none" stroke="var(--danger, #dc2626)" stroke-width="1.6" marker-end="url(#arr-red)" />
+
+  
+  <rect x="480" y="94" width="244" height="82" rx="6" fill="var(--success, #16a34a)" fill-opacity="0.08" stroke="var(--success, #16a34a)" stroke-width="1.4" />
+  <text x="602" y="114" font-size="12" font-weight="bold" text-anchor="middle" fill="var(--success, #16a34a)">降权：OS【软件】执行特权指令</text>
+  <text x="602" y="133" font-size="11" text-anchor="middle" fill="currentColor">内核代码执行 IRET 等特权指令</text>
+  <text x="602" y="150" font-size="11" text-anchor="middle" fill="currentColor">主动修改 PSW 切回用户态</text>
+  <text x="602" y="167" font-size="11" font-weight="bold" text-anchor="middle" fill="var(--success, #16a34a)">（你记的“特权指令写 PSW”在这里）</text>
+
+  <path d="M 470 205 L 602 205 L 602 178" fill="none" stroke="var(--success, #16a34a)" stroke-width="1.6" marker-end="url(#arr-green)" />
+  <path d="M 602 94 L 602 63 L 472 63" fill="none" stroke="var(--success, #16a34a)" stroke-width="1.6" marker-end="url(#arr-green)" />
+
+  
+  <rect x="16" y="242" width="708" height="32" rx="5" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.1" />
+  <text x="370" y="262" font-size="12" font-weight="bold" text-anchor="middle" fill="currentColor">408 划界标准：硬件完成 = 未进程序前“中断隐指令”自动干；软件完成 = 进程序后由代码（含特权指令）干</text>
+</svg>
+
+| **主存页表状态**                | **TLB 中同虚页（相同 Tag + 组号）允许的状态**                           | **绝对不可能出现的状态**                              |
+| ------------------------- | -------------------------------------------------------- | ------------------------------------------- |
+| **`P = 0`**（不在内存）         | 不在 TLB 中；或在 TLB 中但 **`V = 0`**（此时 PPN 任意残留均可）            | **`V = 1`**（无论 PPN 是多少）                     |
+| **`P = 1, PPN = X`**（在内存） | 不在 TLB 中；或 **`V = 0`**（PPN 任意）；或 **`V = 1` 且 `PPN = X`** | **`V = 1` 且 `PPN ≠ X`**                     |
+| **未提及的其他虚页**（不同 Tag）      | `V = 0` 或 `V = 1` 均有可能                                   | 仅当单进程且明确“无页面共享”时，不可与已知 `P = 1` 的页共享同一 `PPN` |
+
 **磁盘初始化**本身就包含 3 个步骤：**① 低级格式化（物理格式化）→ ② 磁盘分区 → ③ 逻辑格式化**。它和“开机时的 OS 初始化”不是并列关系，而是完全不同阶段的事。
  把超级块、inode 区、空闲块位示图、根目录写入磁盘，这是**逻辑格式化**（磁盘初始化的第 3 步）
 开机重复的是**系统引导 + OS 在内存中的初始化**
@@ -189,13 +247,27 @@ PV 操作都是记录型信号量，
 在**系统开机初始化**（以及后续加载设备驱动）时，由 **OS 把各个中断服务程序的入口地址填入内存中的中断向量表**，并执行特权指令把表的首地址写入**中断向量表基址寄存器**（如 x86 的 IDTR）
 ## CO
 
+左规右规，是小数点不变，数字在移动! 左规可以多次，在加减法中，右规最多一次!
+
+
 Flash，小页读写，大块擦
 超标量处理器采用的是**动态多发射**，**硬件动态调度**
 **VLIW = 编译器静态调度**。
 
 ## CN
-反码求和
-ALOHA 们
+
+
+| **术语**      | **所属层次** | **标准最大值**            | **是否包含本层首部？**                           | **记忆锚点**                       |
+| ----------- | -------- | -------------------- | --------------------------------------- | ------------------------------ |
+| **以太网数据帧**  | 数据链路层    | **$1518\,\text{B}$** | **包含**（$14\text{B}$ 首部 $+ 4\text{B}$ 尾） | 完整物理帧（不含 $8\text{B}$ 前导码）      |
+| **MTU**     | 数据链路层    | **$1500\,\text{B}$** | **不包含** MAC 首尾                          | 链路层货箱内径 $=$ **IP 数据报总长**       |
+| **IP 数据报**  | 网络层      | **$1500\,\text{B}$** | **包含**（$20\text{B}$ IP 首部）              | 去掉 IP 首部后剩 $1480\,\text{B}$ 载荷 |
+| **TCP 报文段** | 传输层      | **$1480\,\text{B}$** | **包含**（$20\text{B}$ TCP 首部）             | 整个 TCP 单元的总长度                  |
+| **MSS**     | 传输层      | **$1460\,\text{B}$** | **不包含** TCP 首部                          | **特例！** 专指 TCP 的纯数据载荷上限        |
+|             |          |                      |                                         |                                |
+|             |          |                      |                                         |                                |
+
+
 
 
 IPV6，没分片，没校验和
