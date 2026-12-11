@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796979760512-21t4zxrif",
+  "providerId": "codex",
+  "title": "分析27届考研408命题趋势与考前心态",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796979760520,
+  "updatedAt": 1796988562567,
+  "lastResponseAt": 1796980040108,
+  "sessionId": "01a26457-45f5-7552-bc3e-226260968826",
+  "providerState": {
+    "threadId": "01a26457-45f5-7552-bc3e-226260968826",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\11\\rollout-2026-12-11T17-02-56-01a26457-45f5-7552-bc3e-226260968826.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "usage": {
+    "inputTokens": 32838,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 32768,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 32838,
+    "percentage": 3,
+    "model": "gpt-6.1-sol"
+  }
+}

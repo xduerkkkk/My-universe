@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796990232554-adnkfehq2",
+  "providerId": "codex",
+  "title": "针对完形错题设计练习并总结错因与固定搭配",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796990232555,
+  "updatedAt": 1796990382615,
+  "lastResponseAt": 1796990382615,
+  "sessionId": "01a264f6-e891-7b20-a6e7-929ea7b0d0bb",
+  "providerState": {
+    "threadId": "01a264f6-e891-7b20-a6e7-929ea7b0d0bb",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\11\\rollout-2026-12-11T19-57-17-01a264f6-e891-7b20-a6e7-929ea7b0d0bb.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/04完型.md",
+  "usage": {
+    "inputTokens": 30025,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 4096,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 30025,
+    "percentage": 2,
+    "model": "gpt-6.1-sol"
+  }
+}

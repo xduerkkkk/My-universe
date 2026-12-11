@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796988820685-sugp612mf",
+  "providerId": "codex",
+  "title": "制定英语作文最后7天训练计划",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796988820686,
+  "updatedAt": 1796990195082,
+  "lastResponseAt": 1796989961830,
+  "sessionId": "01a264e1-706e-7db0-81ac-508fcda1edfb",
+  "providerState": {
+    "threadId": "01a264e1-706e-7db0-81ac-508fcda1edfb",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\11\\rollout-2026-12-11T19-33-50-01a264e1-706e-7db0-81ac-508fcda1edfb.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "usage": {
+    "inputTokens": 60784,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 60544,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 60784,
+    "percentage": 5,
+    "model": "gpt-6.1-sol"
+  }
+}
