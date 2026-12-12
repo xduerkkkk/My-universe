@@ -14,3 +14,7 @@ X 方< 4Y 方这种，一定记得开根号, 带绝对值!!!
 
 
 
+
+# 408
+![[_attachments/image/Pasted image 20261212151417.jpeg]]
+

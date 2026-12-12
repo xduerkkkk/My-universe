@@ -236,7 +236,8 @@
               "title": "最后一舞LastDance"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -256,7 +257,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
+                "file": "2.知识库/20.North_star_ZJU/LastOverCOme.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -382,11 +383,16 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "d821850bab6d9ecb",
+  "active": "3e752a0aa7ec471b",
   "lastOpenFiles": [
+    "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md",
+    "2.知识库/20.North_star_ZJU/LastOverCOme.md",
+    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
+    "_attachments/image/Pasted image 20261212151417.jpeg",
+    "_attachments/image/Pasted image 20261212141203.jpeg",
+    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/03新思想.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
-    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/02当代.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/05史纲.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/04思修.md",
@@ -398,9 +404,7 @@
     "_attachments/image/Pasted image 20261211223926.jpeg",
     "_attachments/image/Pasted image 20261211223910.jpeg",
     "_attachments/image/Pasted image 20261211223856.jpeg",
-    "2.知识库/20.North_star_ZJU/LastOverCOme.md",
     "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/01七选五.md",
-    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
     "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/05冲刺靶向-翻译埋雷练.md",
     "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/07完型-最后7天错因回收与靶向练.md",
     "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/03翻译19-23.md",
@@ -413,13 +417,10 @@
     "2.知识库/20.North_star_ZJU/200.英语积累/03作文/大作文计划.md",
     "2.知识库/20.North_star_ZJU/200.英语积累/03作文/训练记录/小作文1.md",
     "2.知识库/20.North_star_ZJU/200.英语积累/03作文/素材积累2.md",
-    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/范文分段对照与词汇短语句子反错大全.md",
     "_attachments/image/Pasted image 20261211160359.jpeg",
     "_attachments/image/Pasted image 20261210194701.jpeg",
     "_attachments/image/Pasted image 20261210142617.jpeg",
     "_attachments/image/Pasted image 20261210114524.jpeg",
-    "_attachments/image/Pasted image 20261210113306.jpeg",
-    "_attachments/image/Pasted image 20261209211935.jpeg",
     "_attachments/27 408押题整理/27 408押题文档-原文.pdf",
     "_attachments/27 408押题整理",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/未命名",
