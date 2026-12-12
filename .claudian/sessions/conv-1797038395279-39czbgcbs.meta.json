@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797038395279-39czbgcbs",
+  "providerId": "codex",
+  "title": "补齐思修、新思想与当代笔记，统一格式并加粗关键词",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797038395280,
+  "updatedAt": 1797044419181,
+  "lastResponseAt": 1797044419181,
+  "sessionId": "01a267d5-d064-7d40-a9c6-972f6c13c8b5",
+  "providerState": {
+    "threadId": "01a267d5-d064-7d40-a9c6-972f6c13c8b5",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\12\\rollout-2026-12-12T09-20-00-01a267d5-d064-7d40-a9c6-972f6c13c8b5.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
+  "usage": {
+    "inputTokens": 83264,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 4352,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 83264,
+    "percentage": 7,
+    "model": "gpt-6.1-sol"
+  }
+}
