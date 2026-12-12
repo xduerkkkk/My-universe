@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797073828600-xs4m3h8d3",
+  "providerId": "codex",
+  "title": "重排12月12日至18日英语大小作文训练，加量并补全专题词与答案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797073828603,
+  "updatedAt": 1797074633441,
+  "lastResponseAt": 1797074633441,
+  "sessionId": "01a269f2-7c2a-7a31-bf67-fcb8137be2dc",
+  "providerState": {
+    "threadId": "01a269f2-7c2a-7a31-bf67-fcb8137be2dc",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\12\\rollout-2026-12-12T19-10-33-01a269f2-7c2a-7a31-bf67-fcb8137be2dc.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文20天易错与表达训练.md",
+  "usage": {
+    "inputTokens": 75462,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 71808,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 75462,
+    "percentage": 6,
+    "model": "gpt-6.3-astra"
+  }
+}

@@ -45,7 +45,7 @@
       "cliPathsByHost": {
         "LAPTOP-CRUR6NAG": "D:\\CodexCLI\\codex.exe"
       },
-      "customModels": "gemini-4-carbon\ngemini-4-argon\ngpt-6.1-sol\ngpt-6.2-sol\n\n\n",
+      "customModels": "gemini-4-carbon\ngemini-4-argon\ngpt-6.1-sol\ngpt-6.2-sol\ngpt-6.3-astra\n\n",
       "reasoningSummary": "detailed",
       "environmentVariables": "",
       "environmentHash": "",
@@ -69,7 +69,7 @@
   "settingsProvider": "claude",
   "savedProviderModel": {
     "claude": "sonnet[1m]",
-    "codex": "gpt-6.1-sol"
+    "codex": "gpt-6.3-astra"
   },
   "savedProviderEffort": {
     "claude": "medium",
