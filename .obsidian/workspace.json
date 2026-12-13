@@ -250,8 +250,7 @@
               "title": "最后一舞LastDance"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "horizontal",
@@ -271,7 +270,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/LastOverCOme.md",
+                "file": "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -368,7 +367,8 @@
               "title": "统计"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -397,11 +397,12 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "3e752a0aa7ec471b",
+  "active": "4492266185405952",
   "lastOpenFiles": [
-    "_attachments/image/Pasted image 20261212224825.jpeg",
+    "2.知识库/20.North_star_ZJU/203.政治/分析题/04思修.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
     "2.知识库/20.North_star_ZJU/LastOverCOme.md",
+    "_attachments/image/Pasted image 20261212224825.jpeg",
     "_attachments/image/Pasted image 20261212221640.jpeg",
     "_attachments/image/Pasted image 20261212221624.jpeg",
     "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
@@ -434,7 +435,6 @@
     "_attachments/image/Pasted image 20261211223910.jpeg",
     "_attachments/image/Pasted image 20261211223856.jpeg",
     "_attachments/image/Pasted image 20261211160359.jpeg",
-    "_attachments/image/Pasted image 20261210194701.jpeg",
     "_attachments/27 408押题整理/27 408押题文档-原文.pdf",
     "_attachments/27 408押题整理",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/未命名",
