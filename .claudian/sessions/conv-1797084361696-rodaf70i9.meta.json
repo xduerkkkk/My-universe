@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797084361696-rodaf70i9",
+  "providerId": "codex",
+  "title": "感叹数量之多",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797084361697,
+  "updatedAt": 1797084677110,
+  "lastResponseAt": 1797084677110,
+  "sessionId": "01a26a93-35cf-7d71-a220-a1c6cf81c5de",
+  "providerState": {
+    "threadId": "01a26a93-35cf-7d71-a220-a1c6cf81c5de",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\12\\rollout-2026-12-12T22-06-07-01a26a93-35cf-7d71-a220-a1c6cf81c5de.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
+  "usage": {
+    "inputTokens": 24594,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 21888,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 24594,
+    "percentage": 2,
+    "model": "gpt-6.3-astra"
+  }
+}

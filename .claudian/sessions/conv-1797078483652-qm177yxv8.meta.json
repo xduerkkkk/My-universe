@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797078483652-qm177yxv8",
+  "providerId": "codex",
+  "title": "将每道题的解析移到对应题目下方",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797078483653,
+  "updatedAt": 1797079606812,
+  "lastResponseAt": 1797078574004,
+  "sessionId": "01a26a39-840c-77e3-9247-88584b1b6162",
+  "providerState": {
+    "threadId": "01a26a39-840c-77e3-9247-88584b1b6162",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\12\\rollout-2026-12-12T20-28-09-01a26a39-840c-77e3-9247-88584b1b6162.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/07完型-最后7天错因回收与靶向练.md",
+  "usage": {
+    "inputTokens": 19378,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 16512,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 19378,
+    "percentage": 2,
+    "model": "gpt-6.3-astra"
+  }
+}

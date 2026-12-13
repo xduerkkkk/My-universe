@@ -15,6 +15,24 @@
 趋于成熟：两党三论改造政府
 继续发展：两论两在一关于
 
+毛泽思想活的灵魂，是群主
+
+二大二反
+四大领导工农盟
+五大争取领导权
+
+![[_attachments/image/Pasted image 20261212221624.jpeg]]
+
+![[_attachments/image/Pasted image 20261212221640.jpeg]]
+
+
+![[_attachments/image/Pasted image 20261212224825.jpeg]]
+
+
+瓦窑堡解决党的政治路线问题
+
+
+
 # 英语
 。**in ... terms 是极高频固定搭配，意思是“从……角度来看 / 就……而言 / 在……层面上”**。
 
