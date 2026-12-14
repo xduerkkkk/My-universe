@@ -1,4 +1,13 @@
 
+# 英语
+
+fluctuate between A and B；
+show an overall upward trend；
+rise from … to …；
+personal development **ranked first at** 65%, **followed by** salary level (53%) **and** company reputation (31%), **whereas** working environment **stood at only** 9%
+**strike a healthy balance between**
+
+
 
 # 数学
 
