@@ -18,7 +18,9 @@ Ex=xf (x) 积分，别跳步，写出来
 
 求 E (x^2)，看好了 D (x) -E (x)^2  到底带^2 没! 
 
+![[_attachments/image/Pasted image 20261214102242.jpeg]]
 
+![[_attachments/image/Pasted image 20261214102748.jpeg]]
 
 
 
