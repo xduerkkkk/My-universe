@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797297482015-0irstvw7y",
+  "providerId": "codex",
+  "title": "确认能否读取哔哩哔哩视频内容",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797297482017,
+  "updatedAt": 1797297544539,
+  "lastResponseAt": 1797297544539,
+  "sessionId": "01a27747-2a7e-7343-8db9-099669b508d5",
+  "providerState": {
+    "threadId": "01a27747-2a7e-7343-8db9-099669b508d5",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\15\\rollout-2026-12-15T09-18-07-01a27747-2a7e-7343-8db9-099669b508d5.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/05冲刺靶向-翻译埋雷练.md",
+  "usage": {
+    "inputTokens": 14357,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 12559,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 14357,
+    "percentage": 1,
+    "model": "gpt-6.3-astra"
+  }
+}

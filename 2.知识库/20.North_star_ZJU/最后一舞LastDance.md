@@ -33,6 +33,11 @@ Ex=xf (x) 积分，别跳步，写出来
 
 
 
+![[_attachments/image/Pasted image 20261215110521.jpeg]]
+
+![[_attachments/image/Pasted image 20261215111124.jpeg]]
+![[_attachments/image/Pasted image 20261215112654.jpeg]]
+
 
 
 # 408
