@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797332633736-zovbf5j5h",
+  "providerId": "codex",
+  "title": "整理 LastOverCOme 薄弱知识点并将押题课要点补入 LastDance",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797332633736,
+  "updatedAt": 1797332995179,
+  "lastResponseAt": 1797332995179,
+  "sessionId": "01a2795f-8ac5-7a10-aa27-319e6a58e48b",
+  "providerState": {
+    "threadId": "01a2795f-8ac5-7a10-aa27-319e6a58e48b",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\15\\rollout-2026-12-15T19-03-59-01a2795f-8ac5-7a10-aa27-319e6a58e48b.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/LastOverCOme.md",
+  "usage": {
+    "inputTokens": 34905,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 25782,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 34905,
+    "percentage": 3,
+    "model": "gpt-6.3-astra"
+  }
+}

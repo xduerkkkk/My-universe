@@ -134,37 +134,9 @@
               "icon": "lucide-file",
               "title": "作文20天易错与表达训练"
             }
-          },
-          {
-            "id": "30addc9f48412651",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2.知识库/20.North_star_ZJU/203.政治/分析题/04思修.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "04思修"
-            }
-          },
-          {
-            "id": "c20fe043c32c1535",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2.知识库/20.North_star_ZJU/408救命/栈表达式.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "栈表达式"
-            }
           }
         ],
-        "currentTab": 9
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -265,11 +237,11 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 303.8423156738281
+    "width": 373.2576904296875
   },
   "right": {
     "id": "cd5b59e525c8c47a",
@@ -285,7 +257,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
+                "file": "2.知识库/20.North_star_ZJU/LastOverCOme.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -382,11 +354,12 @@
               "title": "统计"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 362.3306884765625
+    "width": 374.1461181640625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -411,11 +384,19 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "dcd962f32cab020a",
+  "active": "3e752a0aa7ec471b",
   "lastOpenFiles": [
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文20天易错与表达训练.md",
     "2.知识库/20.North_star_ZJU/LastOverCOme.md",
-    "2.知识库/20.North_star_ZJU/408救命/栈表达式.md",
+    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
+    "Clippings/27考研408最后一课：考前绝密押题！.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/04树/04算法重刷.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/押题代码题.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/04树/03应用题.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/04树/02王道题.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/03操作系统/01进程与线程/03强化课--PV操作整理版.md",
+    "2.知识库/20.North_star_ZJU/203.政治/分析题/04思修.md",
+    "2.知识库/20.North_star_ZJU/408救命/栈表达式.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/03操作系统/01进程与线程/03强化课--PV操作.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-05计网场景与TCP_HTTP.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-04虚拟存储器与文件IO.md",
@@ -430,7 +411,6 @@
     "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408全量卡片-覆盖与校正说明.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/CN-技巧.md",
-    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
     "_attachments/image/Pasted image 20261215141205.jpeg",
     "_attachments/image/Pasted image 20261215140555.jpeg",
     "_attachments/image/Pasted image 20261215140523.jpeg",
@@ -438,13 +418,6 @@
     "_attachments/image/Pasted image 20261215112654.jpeg",
     "_attachments/image/Pasted image 20261215111124.jpeg",
     "_attachments/image/Pasted image 20261215110521.jpeg",
-    "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/05冲刺靶向-翻译埋雷练.md",
-    "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/05冲刺靶向-翻译埋雷练-校订说明.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/04思修.md",
-    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/小作文背诵.md",
-    "Clippings/【分析题急救】考研政治92分全国第一手把手抄材料，啥都不背也能35+.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/01马原抄材料-考前启动卡.md",
     "_attachments/image/Pasted image 20261214102748.jpeg",
     "_attachments/image/Pasted image 20261214102242.jpeg",
     "_attachments/image/Pasted image 20261213191701.jpeg",
