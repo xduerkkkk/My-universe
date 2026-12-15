@@ -148,9 +148,23 @@
               "icon": "lucide-file",
               "title": "04思修"
             }
+          },
+          {
+            "id": "c20fe043c32c1535",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2.知识库/20.North_star_ZJU/408救命/栈表达式.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "栈表达式"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -271,7 +285,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
+                "file": "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -397,14 +411,33 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "354355a7546c043a",
+  "active": "dcd962f32cab020a",
   "lastOpenFiles": [
+    "2.知识库/20.North_star_ZJU/LastOverCOme.md",
+    "2.知识库/20.North_star_ZJU/408救命/栈表达式.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/03操作系统/01进程与线程/03强化课--PV操作整理版.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/03操作系统/01进程与线程/03强化课--PV操作.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-05计网场景与TCP_HTTP.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-04虚拟存储器与文件IO.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-02软硬件互斥与PV前面的原理.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-01MIPS与流水线数据通路.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-00总览.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-00入口.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/拓展知识.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/未命名.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/CO-技巧.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-方案与小样.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408全量卡片-覆盖与校正说明.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/CN-技巧.md",
     "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
-    "_attachments/image/Pasted image 20261215112654.jpeg",
+    "_attachments/image/Pasted image 20261215141205.jpeg",
+    "_attachments/image/Pasted image 20261215140555.jpeg",
+    "_attachments/image/Pasted image 20261215140523.jpeg",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
+    "_attachments/image/Pasted image 20261215112654.jpeg",
     "_attachments/image/Pasted image 20261215111124.jpeg",
     "_attachments/image/Pasted image 20261215110521.jpeg",
-    "2.知识库/20.North_star_ZJU/LastOverCOme.md",
     "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/05冲刺靶向-翻译埋雷练.md",
     "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/05冲刺靶向-翻译埋雷练-校订说明.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
@@ -412,29 +445,11 @@
     "2.知识库/20.North_star_ZJU/200.英语积累/03作文/小作文背诵.md",
     "Clippings/【分析题急救】考研政治92分全国第一手把手抄材料，啥都不背也能35+.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/01马原抄材料-考前启动卡.md",
-    "Clippings/【分析题急救】考研政治92分全国第一手把手抄材料，啥都不背也能35+ 3.md",
-    "Clippings/【分析题急救】考研政治92分全国第一手把手抄材料，啥都不背也能35+ 2.md",
-    "Clippings/【分析题急救】考研政治92分全国第一手把手抄材料，啥都不背也能35+ 1.md",
-    "2.知识库/20.North_star_ZJU/200.英语积累/01考研真题/07完型-最后7天错因回收与靶向练.md",
-    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文20天易错与表达训练.md",
-    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/小作文模板.md",
-    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/训练记录/小作文1.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/押题代码题.md",
-    "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md",
     "_attachments/image/Pasted image 20261214102748.jpeg",
     "_attachments/image/Pasted image 20261214102242.jpeg",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/01唯物史观.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/01认识论.md",
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/01辩证法.md",
-    "Clippings/考研政治抄材料（2小时速成大题） 1.md",
-    "Clippings/考研政治抄材料（2小时速成大题）.md",
     "_attachments/image/Pasted image 20261213191701.jpeg",
     "2.知识库/20.North_star_ZJU/408救命",
     "_attachments/image/Pasted image 20261212224825.jpeg",
-    "_attachments/image/Pasted image 20261212221640.jpeg",
-    "_attachments/image/Pasted image 20261212221624.jpeg",
-    "_attachments/image/Pasted image 20261212151417.jpeg",
     "_attachments/27 408押题整理/27 408押题文档-原文.pdf",
     "_attachments/27 408押题整理",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/未命名",

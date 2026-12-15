@@ -38,11 +38,20 @@ Ex=xf (x) 积分，别跳步，写出来
 ![[_attachments/image/Pasted image 20261215111124.jpeg]]
 ![[_attachments/image/Pasted image 20261215112654.jpeg]]
 
+S (0) 等于 1！以及积分的时候注意
+![[_attachments/image/Pasted image 20261215140523.jpeg]]
+![[_attachments/image/Pasted image 20261215140555.jpeg]]
+
+
+![[_attachments/image/Pasted image 20261215141205.jpeg]]
 
 
 # 408
 
 ![[_attachments/image/Pasted image 20261212151417.jpeg]]
+
+
+前转中，后转中，
 
 
 平衡二叉树调整即叔叔黑调整然后是调整后的根为黑叶为红不管之前是啥样
