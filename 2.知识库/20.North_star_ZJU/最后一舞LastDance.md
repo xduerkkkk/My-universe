@@ -11,6 +11,9 @@ personal development **ranked first at** 65%, **followed by** salary level (
 
 # 数学
 
+
+x 分之一积分，lnx，带绝对值！
+
 ![[_attachments/image/Pasted image 20261216113705.jpeg]]
 
 
@@ -68,6 +71,9 @@ S (0) 等于 1！以及积分的时候注意
 
 
 ![[_attachments/image/Pasted image 20261215141205.jpeg]]
+
+![[_attachments/image/Pasted image 20261216205859.jpeg]]
+
 
 
 # 408

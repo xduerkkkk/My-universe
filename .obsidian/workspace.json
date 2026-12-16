@@ -136,17 +136,19 @@
             }
           },
           {
-            "id": "78cf5064c4a7a746",
+            "id": "e809f239c8b7ceb9",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/408救命/考前必做.md",
+                "file": "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
-              "title": "考前必做"
+              "title": "00自我梳理"
             }
           }
         ],
@@ -250,12 +252,11 @@
               "title": "最后一舞LastDance"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 371.0423278808594
+    "width": 275.78076171875
   },
   "right": {
     "id": "cd5b59e525c8c47a",
@@ -271,7 +272,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/408救命/考前必做.md",
+                "file": "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -373,7 +374,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 393.34619140625
+    "width": 450.2076416015625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -398,13 +399,18 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "78cf5064c4a7a746",
+  "active": "3682a8a8364fef4a",
   "lastOpenFiles": [
-    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
-    "2.知识库/20.North_star_ZJU/408救命/考前必做.md",
     "2.知识库/20.North_star_ZJU/LastOverCOme.md",
-    "_attachments/image/Pasted image 20261216193304.jpeg",
+    "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
+    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
+    "2.知识库/20.North_star_ZJU/203.政治/分析题/01马原抄材料-考前启动卡.md",
+    "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/押题代码题.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文20天易错与表达训练.md",
+    "2.知识库/20.North_star_ZJU/408救命/考前必做.md",
+    "_attachments/image/Pasted image 20261216205859.jpeg",
     "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md",
+    "_attachments/image/Pasted image 20261216193304.jpeg",
     "_attachments/image/Pasted image 20261216170921.jpeg",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/未命名.md",
     "_attachments/image/Pasted image 20261216165521.jpeg",
@@ -415,7 +421,6 @@
     "_attachments/image/Pasted image 20261216143952.jpeg",
     "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划-12月16日最后阶段调整前备份.md",
     "_attachments/image/Pasted image 20261216113705.jpeg",
-    "_attachments/image/Pasted image 20261216113150.jpeg",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学杜绝粗心.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/手稿错题索引.md",
@@ -432,9 +437,6 @@
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/01级数奇偶下标.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/01线面积分对称性.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/二次型配方法原理.md",
-    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/00数学记忆.md",
-    "2.知识库/20.North_star_ZJU/201.数学/新新增增题.md",
-    "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/01计算机记忆.md",
     "2.知识库/20.North_star_ZJU/408救命",
     "_attachments/27 408押题整理/27 408押题文档-原文.pdf",
     "_attachments/27 408押题整理",
