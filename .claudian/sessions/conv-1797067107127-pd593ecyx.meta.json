@@ -4,8 +4,8 @@
   "title": "梳理考研数学和408考前最后一周的复习安排与优先级",
   "titleGenerationStatus": "success",
   "createdAt": 1797067107129,
-  "updatedAt": 1797073626323,
-  "lastResponseAt": 1797073626323,
+  "updatedAt": 1797401120957,
+  "lastResponseAt": 1797401120957,
   "sessionId": "01a2698b-ec09-72f3-9fba-bb08cb5ca977",
   "providerState": {
     "threadId": "01a2698b-ec09-72f3-9fba-bb08cb5ca977",
@@ -14,13 +14,13 @@
   },
   "currentNote": "2.知识库/20.North_star_ZJU/LastOverCOme.md",
   "usage": {
-    "inputTokens": 48915,
+    "inputTokens": 60324,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 46592,
+    "cacheReadInputTokens": 55856,
     "contextWindow": 1216000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 48915,
-    "percentage": 4,
+    "contextTokens": 60324,
+    "percentage": 5,
     "model": "gpt-6.3-astra"
   }
 }
