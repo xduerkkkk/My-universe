@@ -11,6 +11,30 @@ personal development **ranked first at** 65%, **followed by** salary level (
 
 # 数学
 
+![[_attachments/image/Pasted image 20261216113705.jpeg]]
+
+
+
+![[_attachments/image/Pasted image 20261216113150.jpeg]]
+
+![[_attachments/image/Pasted image 20261216112953.jpeg]]
+
+
+
+
+![[_attachments/image/Pasted image 20261216112654.jpeg]]
+
+
+![[_attachments/image/Pasted image 20261216103547.jpeg]]
+
+
+![[_attachments/image/Pasted image 20261216112220.jpeg]]
+
+![[_attachments/image/Pasted image 20261216101949.jpeg]]
+
+![[_attachments/image/Pasted image 20261216094249.jpeg]]
+泰勒公式可以这样，f (x) 整体替换成另一个函数整体
+
 碰到不等式>,< 做运算时一定一定注意符号，
 如果是俩个负数，不等号同时平方时需要变号!!!!
 
