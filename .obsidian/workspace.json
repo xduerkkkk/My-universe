@@ -253,11 +253,11 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 750.611572265625
+    "width": 893.8731079101562
   },
   "right": {
     "id": "cd5b59e525c8c47a",
@@ -273,7 +273,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
+                "file": "2.知识库/20.North_star_ZJU/LastOverCOme.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -399,11 +399,17 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "dcd962f32cab020a",
+  "active": "3e752a0aa7ec471b",
   "lastOpenFiles": [
     "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/押题代码题.md",
     "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
+    "_attachments/image/Pasted image 20261217194453.jpeg",
     "2.知识库/20.North_star_ZJU/LastOverCOme.md",
+    "_attachments/image/Pasted image 20261217193717.jpeg",
+    "_attachments/image/Pasted image 20261217173050.jpeg",
+    "_attachments/image/Pasted image 20261217172747.jpeg",
+    "_attachments/image/Pasted image 20261217162406.jpeg",
+    "_attachments/image/Pasted image 20261217162242.jpeg",
     "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
     "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
@@ -414,13 +420,7 @@
     "2.知识库/20.North_star_ZJU/203.政治/分析题/01马原抄材料-考前启动卡.md",
     "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文20天易错与表达训练.md",
     "2.知识库/20.North_star_ZJU/408救命/考前必做.md",
-    "_attachments/image/Pasted image 20261216205859.jpeg",
-    "_attachments/image/Pasted image 20261216193304.jpeg",
-    "_attachments/image/Pasted image 20261216170921.jpeg",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/未命名.md",
-    "_attachments/image/Pasted image 20261216165521.jpeg",
-    "_attachments/image/Pasted image 20261216164522.jpeg",
-    "_attachments/image/Pasted image 20261216162946.jpeg",
     "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划-12月16日最后阶段调整前备份.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学杜绝粗心.md",
@@ -436,7 +436,6 @@
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/01收敛半径.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/01反函数.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/01级数奇偶下标.md",
-    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/01线面积分对称性.md",
     "2.知识库/20.North_star_ZJU/408救命",
     "_attachments/27 408押题整理/27 408押题文档-原文.pdf",
     "_attachments/27 408押题整理",

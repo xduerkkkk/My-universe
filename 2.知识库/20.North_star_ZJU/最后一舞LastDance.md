@@ -104,6 +104,413 @@ S (0) 等于 1！以及积分的时候注意
 
 
 # 408
+
+
+
+
+
+![[_attachments/image/Pasted image 20261217193717.jpeg]]
+
+
+
+
+
+ SDT → DCT → COCT → CHCT
+ 
+RAID，0 无冗余，1 镜像，2 海明
+
+
+结构体**总大小**，必须是**所有成员中最大基本类型大小的整数倍**
+
+| 转换方向                     | 扫描顺序     | 入栈对象 | 弹栈条件 / 拼接顺序           | 易错细节                  |
+| ------------------------ | -------- | ---- | --------------------- | --------------------- |
+| **中 \(\rightarrow \) 后** | 从左往右     | 运算符  | **栈顶 \(\ge \) 当前** 弹栈 | 遇到 `(` 停止弹栈，括号不输出     |
+| **中 \(\rightarrow \) 前** | **从右往左** | 运算符  | **栈顶 \(>\) 当前** 弹栈    | 遇到 `)` 入栈；**最终结果要逆序** |
+| **后 \(\rightarrow \) 中** | 从左往右     | 操作数  | **后弹** 运算符 **先弹**     | 必要时加括号维持原优先级          |
+| **前 \(\rightarrow \) 中** | **从右往左** | 操作数  | **先弹** 运算符 **后弹**     | 不用逆序，最后栈底唯一元素即答案      |
+|                          |          |      |                       |                       |
+|                          |          |      |                       |                       |
+|                          |          |      |                       |                       |
+|                          |          |      |                       |                       |
+nextval，比如 next 是 1，找第一个，也就下标 0，而不是下标 1!
+
+
+B+树是按孩子的最大值作为索引
+
+![[_attachments/image/Pasted image 20261217194453.jpeg]]
+
+![[_attachments/image/Pasted image 20261217172747.jpeg]]
+
+十字链表 
+
+/<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 365" width="100%" role="img" aria-label="有向图的十字链表结构与数度路线示意图">
+  <defs>
+    <marker id="m1-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--success, #2e7d32)" />
+    </marker>
+    <marker id="m1-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--accent, #1976d2)" />
+    </marker>
+    <marker id="m1-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" />
+    </marker>
+  </defs>
+
+  
+  <g font-size="13" fill="currentColor">
+    <text x="16" y="34" font-weight="700">顶点:</text>
+    <rect x="56" y="14" width="184" height="30" rx="5" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.2" />
+    <line x1="106" y1="14" x2="106" y2="44" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="170" y1="14" x2="170" y2="44" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="81" y="34" text-anchor="middle">data</text>
+    <text x="138" y="34" text-anchor="middle" fill="var(--accent, #1976d2)" font-weight="600">firstin</text>
+    <text x="205" y="34" text-anchor="middle" fill="var(--success, #2e7d32)" font-weight="600">firstout</text>
+
+    <text x="260" y="34" font-weight="700">弧结点:</text>
+    <rect x="314" y="14" width="248" height="30" rx="5" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.2" />
+    <line x1="380" y1="14" x2="380" y2="44" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="452" y1="14" x2="452" y2="44" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="507" y1="14" x2="507" y2="44" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="347" y="34" text-anchor="middle">tailvex</text>
+    <text x="416" y="34" text-anchor="middle">headvex</text>
+    <text x="479" y="34" text-anchor="middle" fill="var(--accent, #1976d2)" font-weight="600">hlink</text>
+    <text x="534" y="34" text-anchor="middle" fill="var(--success, #2e7d32)" font-weight="600">tlink</text>
+
+    
+    <line x1="582" y1="22" x2="612" y2="22" stroke="var(--success, #2e7d32)" stroke-width="2" marker-end="url(#m1-green)" />
+    <text x="620" y="27" fill="var(--success, #2e7d32)" font-weight="600">出边链 (tlink)</text>
+    <line x1="582" y1="42" x2="612" y2="42" stroke="var(--accent, #1976d2)" stroke-width="2" marker-end="url(#m1-blue)" />
+    <text x="620" y="47" fill="var(--accent, #1976d2)" font-weight="600">入边链 (hlink)</text>
+  </g>
+
+  <line x1="16" y1="60" x2="744" y2="60" stroke="currentColor" stroke-opacity="0.18" stroke-width="1" />
+
+  
+  <g>
+    <text x="84" y="88" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">有向图示例</text>
+    
+    <line x1="76" y1="149" x2="50" y2="226" stroke="currentColor" stroke-width="1.8" marker-end="url(#m1-dark)" />
+    <line x1="92" y1="149" x2="118" y2="226" stroke="currentColor" stroke-width="1.8" marker-end="url(#m1-dark)" />
+    <line x1="65" y1="248" x2="100" y2="248" stroke="currentColor" stroke-width="1.8" marker-end="url(#m1-dark)" />
+    
+    <circle cx="84" cy="129" r="20" fill="var(--accent, #1976d2)" fill-opacity="0.12" stroke="currentColor" stroke-width="1.6" />
+    <text x="84" y="134" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">V0</text>
+    <circle cx="44" cy="248" r="20" fill="var(--accent, #1976d2)" fill-opacity="0.12" stroke="currentColor" stroke-width="1.6" />
+    <text x="44" y="253" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">V1</text>
+    <circle cx="124" cy="248" r="20" fill="var(--accent, #1976d2)" fill-opacity="0.12" stroke="currentColor" stroke-width="1.6" />
+    <text x="124" y="253" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">V2</text>
+    <text x="84" y="294" font-size="13" fill="currentColor" opacity="0.75" text-anchor="middle">弧: &lt; 0,1&gt; &lt; 0,2&gt; &lt; 1,2&gt;</text>
+  </g>
+
+  
+  <g font-size="13" font-weight="600" fill="currentColor" text-anchor="middle" opacity="0.8">
+    <text x="207" y="96">data</text>
+    <text x="258" y="96" fill="var(--accent, #1976d2)">firstin</text>
+    <text x="318" y="96" fill="var(--success, #2e7d32)">firstout</text>
+    <text x="480" y="96">弧 &lt; 0,1&gt;</text>
+    <text x="666" y="96">弧 &lt; 0,2&gt;</text>
+  </g>
+
+  
+  
+  <g>
+    <rect x="185" y="110" width="164" height="38" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5" />
+    <line x1="229" y1="110" x2="229" y2="148" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="287" y1="110" x2="287" y2="148" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="207" y="134" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">V0</text>
+    <text x="258" y="135" font-size="14" fill="currentColor" opacity="0.6" text-anchor="middle">^</text>
+    <circle cx="318" cy="129" r="3.5" fill="var(--success, #2e7d32)" />
+  </g>
+
+  
+  <g>
+    <rect x="185" y="188" width="164" height="38" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5" />
+    <line x1="229" y1="188" x2="229" y2="226" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="287" y1="188" x2="287" y2="226" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="207" y="212" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">V1</text>
+    <circle cx="258" cy="207" r="3.5" fill="var(--accent, #1976d2)" />
+    <circle cx="318" cy="207" r="3.5" fill="var(--success, #2e7d32)" />
+  </g>
+
+  
+  <g>
+    <rect x="185" y="266" width="164" height="38" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5" />
+    <line x1="229" y1="266" x2="229" y2="304" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="287" y1="266" x2="287" y2="304" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="207" y="290" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">V2</text>
+    <circle cx="258" cy="285" r="3.5" fill="var(--accent, #1976d2)" />
+    <text x="318" y="291" font-size="14" fill="currentColor" opacity="0.6" text-anchor="middle">^</text>
+  </g>
+
+  
+  
+  <g>
+    <rect x="408" y="110" width="144" height="38" rx="6" fill="var(--success, #2e7d32)" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5" />
+    <line x1="444" y1="110" x2="444" y2="148" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="480" y1="110" x2="480" y2="148" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="516" y1="110" x2="516" y2="148" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="426" y="134" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">0</text>
+    <text x="462" y="134" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">1</text>
+    <text x="498" y="135" font-size="14" fill="currentColor" opacity="0.6" text-anchor="middle">^</text>
+    <circle cx="534" cy="129" r="3.5" fill="var(--success, #2e7d32)" />
+  </g>
+
+  
+  <g>
+    <rect x="594" y="110" width="144" height="38" rx="6" fill="var(--success, #2e7d32)" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5" />
+    <line x1="630" y1="110" x2="630" y2="148" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="666" y1="110" x2="666" y2="148" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="702" y1="110" x2="702" y2="148" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="612" y="134" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">0</text>
+    <text x="648" y="134" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">2</text>
+    <text x="684" y="135" font-size="14" fill="currentColor" opacity="0.6" text-anchor="middle">^</text>
+    <text x="720" y="135" font-size="14" fill="currentColor" opacity="0.6" text-anchor="middle">^</text>
+  </g>
+
+  
+  <g>
+    <rect x="594" y="188" width="144" height="38" rx="6" fill="var(--accent, #1976d2)" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5" />
+    <line x1="630" y1="188" x2="630" y2="226" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="666" y1="188" x2="666" y2="226" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="702" y1="188" x2="702" y2="226" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="612" y="212" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">1</text>
+    <text x="648" y="212" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">2</text>
+    <circle cx="684" cy="207" r="3.5" fill="var(--accent, #1976d2)" />
+    <text x="720" y="213" font-size="14" fill="currentColor" opacity="0.6" text-anchor="middle">^</text>
+    <text x="698" y="246" font-size="13" font-weight="600" fill="currentColor" opacity="0.8" text-anchor="middle">弧 &lt; 1,2&gt;</text>
+  </g>
+
+  
+  <path d="M 321 129 L 404 129" fill="none" stroke="var(--success, #2e7d32)" stroke-width="2" marker-end="url(#m1-green)" />
+  <path d="M 537 129 L 590 129" fill="none" stroke="var(--success, #2e7d32)" stroke-width="2" marker-end="url(#m1-green)" />
+  <path d="M 321 207 L 590 207" fill="none" stroke="var(--success, #2e7d32)" stroke-width="2" marker-end="url(#m1-green)" />
+
+  
+  
+  <path d="M 258 204 L 258 168 L 462 168 L 462 152" fill="none" stroke="var(--accent, #1976d2)" stroke-width="2" marker-end="url(#m1-blue)" />
+  
+  <path d="M 258 288 L 258 322 L 648 322 L 648 230" fill="none" stroke="var(--accent, #1976d2)" stroke-width="2" marker-end="url(#m1-blue)" />
+  
+  <path d="M 684 204 L 684 152" fill="none" stroke="var(--accent, #1976d2)" stroke-width="2" marker-end="url(#m1-blue)" />
+  <text x="714" y="174" font-size="13" font-weight="600" fill="var(--accent, #1976d2)" text-anchor="middle">hlink</text>
+
+  
+  <text x="380" y="352" font-size="13" font-weight="600" fill="currentColor" text-anchor="middle">
+    数度示例：V0 沿绿线 (tlink) 经过 2 个弧 ⇒ 出度=2；V2 沿蓝线 (hlink) 经过 2 个弧 ⇒ 入度=2
+  </text>
+</svg>
+
+
+
+![[_attachments/image/Pasted image 20261217173050.jpeg]]
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 375" width="100%" role="img" aria-label="无向图的邻接多重表结构与动态切换指针数度示意图">
+  <defs>
+    <marker id="m2-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--accent, #1976d2)" />
+    </marker>
+    <marker id="m2-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--danger, #d32f2f)" />
+    </marker>
+    <marker id="m2-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--success, #2e7d32)" />
+    </marker>
+  </defs>
+
+  
+  <g font-size="13" fill="currentColor">
+    <text x="16" y="34" font-weight="700">顶点:</text>
+    <rect x="56" y="14" width="136" height="30" rx="5" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.2" />
+    <line x1="106" y1="14" x2="106" y2="44" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="81" y="34" text-anchor="middle">data</text>
+    <text x="149" y="34" text-anchor="middle" font-weight="600">firstedge</text>
+
+    <text x="212" y="34" font-weight="700">边结点:</text>
+    <rect x="266" y="14" width="216" height="30" rx="5" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.2" />
+    <line x1="320" y1="14" x2="320" y2="44" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="374" y1="14" x2="374" y2="44" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="428" y1="14" x2="428" y2="44" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="293" y="34" text-anchor="middle">ivex</text>
+    <text x="347" y="34" text-anchor="middle" font-weight="600">ilink</text>
+    <text x="401" y="34" text-anchor="middle">jvex</text>
+    <text x="455" y="34" text-anchor="middle" font-weight="600">jlink</text>
+
+    
+    <line x1="504" y1="29" x2="530" y2="29" stroke="var(--accent, #1976d2)" stroke-width="2" marker-end="url(#m2-blue)" />
+    <text x="536" y="34" fill="var(--accent, #1976d2)" font-weight="600">V0 链</text>
+
+    <line x1="584" y1="29" x2="610" y2="29" stroke="var(--danger, #d32f2f)" stroke-width="2" marker-end="url(#m2-red)" />
+    <text x="616" y="34" fill="var(--danger, #d32f2f)" font-weight="600">V1 链</text>
+
+    <line x1="664" y1="29" x2="690" y2="29" stroke="var(--success, #2e7d32)" stroke-width="2" marker-end="url(#m2-green)" />
+    <text x="696" y="34" fill="var(--success, #2e7d32)" font-weight="600">V2 链</text>
+  </g>
+
+  <line x1="16" y1="60" x2="744" y2="60" stroke="currentColor" stroke-opacity="0.18" stroke-width="1" />
+
+  
+  <g>
+    <text x="84" y="88" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">无向图示例</text>
+    <line x1="76" y1="152" x2="50" y2="235" stroke="currentColor" stroke-width="1.8" />
+    <line x1="92" y1="152" x2="118" y2="235" stroke="currentColor" stroke-width="1.8" />
+    <line x1="64" y1="254" x2="104" y2="254" stroke="currentColor" stroke-width="1.8" />
+    <circle cx="84" cy="134" r="20" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.6" />
+    <text x="84" y="139" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">V0</text>
+    <circle cx="44" cy="254" r="20" fill="var(--danger, #d32f2f)" fill-opacity="0.12" stroke="var(--danger, #d32f2f)" stroke-width="1.8" />
+    <text x="44" y="259" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">V1</text>
+    <circle cx="124" cy="254" r="20" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.6" />
+    <text x="124" y="259" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">V2</text>
+    <text x="84" y="300" font-size="13" fill="currentColor" opacity="0.75" text-anchor="middle">边: (0,1) (0,2) (1,2)</text>
+  </g>
+
+  
+  <g font-size="13" font-weight="600" fill="currentColor" text-anchor="middle" opacity="0.8">
+    <text x="208" y="102">data</text>
+    <text x="273" y="102">firstedge</text>
+    <text x="398" y="102">e1 (0,1)</text>
+    <text x="694" y="102">e2 (0,2)</text>
+  </g>
+
+  
+  
+  <g>
+    <rect x="185" y="115" width="130" height="38" rx="6" fill="var(--accent, #1976d2)" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5" />
+    <line x1="231" y1="115" x2="231" y2="153" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="208" y="139" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">V0</text>
+    <circle cx="273" cy="134" r="3.5" fill="var(--accent, #1976d2)" />
+  </g>
+
+  
+  <g>
+    <rect x="185" y="198" width="130" height="38" rx="6" fill="var(--danger, #d32f2f)" fill-opacity="0.1" stroke="var(--danger, #d32f2f)" stroke-width="1.8" />
+    <line x1="231" y1="198" x2="231" y2="236" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="208" y="222" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">V1</text>
+    <circle cx="273" cy="217" r="3.5" fill="var(--danger, #d32f2f)" />
+  </g>
+
+  
+  <g>
+    <rect x="185" y="281" width="130" height="38" rx="6" fill="var(--success, #2e7d32)" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5" />
+    <line x1="231" y1="281" x2="231" y2="319" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="208" y="305" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">V2</text>
+    <circle cx="273" cy="300" r="3.5" fill="var(--success, #2e7d32)" />
+  </g>
+
+  
+  
+  <g>
+    <rect x="376" y="115" width="152" height="38" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5" />
+    <line x1="414" y1="115" x2="414" y2="153" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="452" y1="115" x2="452" y2="153" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="490" y1="115" x2="490" y2="153" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="395" y="139" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">0</text>
+    <circle cx="433" cy="134" r="3.5" fill="var(--accent, #1976d2)" />
+    <text x="471" y="139" font-size="14" font-weight="700" fill="var(--danger, #d32f2f)" text-anchor="middle">1</text>
+    <circle cx="509" cy="134" r="3.5" fill="var(--danger, #d32f2f)" />
+  </g>
+
+  
+  <g>
+    <rect x="588" y="115" width="152" height="38" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5" />
+    <line x1="626" y1="115" x2="626" y2="153" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="664" y1="115" x2="664" y2="153" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="702" y1="115" x2="702" y2="153" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="607" y="139" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">0</text>
+    <text x="645" y="140" font-size="14" fill="currentColor" opacity="0.6" text-anchor="middle">^</text>
+    <text x="683" y="139" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">2</text>
+    <text x="721" y="140" font-size="14" fill="currentColor" opacity="0.6" text-anchor="middle">^</text>
+  </g>
+
+  
+  <g>
+    <rect x="588" y="212" width="152" height="38" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5" />
+    <line x1="626" y1="212" x2="626" y2="250" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="664" y1="212" x2="664" y2="250" stroke="currentColor" stroke-opacity="0.4" />
+    <line x1="702" y1="212" x2="702" y2="250" stroke="currentColor" stroke-opacity="0.4" />
+    <text x="607" y="236" font-size="14" font-weight="700" fill="var(--danger, #d32f2f)" text-anchor="middle">1</text>
+    <text x="645" y="237" font-size="14" font-weight="700" fill="var(--danger, #d32f2f)" text-anchor="middle">^</text>
+    <text x="683" y="236" font-size="14" font-weight="700" fill="currentColor" text-anchor="middle">2</text>
+    <circle cx="721" cy="231" r="3.5" fill="var(--success, #2e7d32)" />
+    <text x="706" y="272" font-size="13" font-weight="600" fill="currentColor" opacity="0.8" text-anchor="middle">e3 (1,2)</text>
+  </g>
+
+  
+  <path d="M 276 134 L 372 134" fill="none" stroke="var(--accent, #1976d2)" stroke-width="2" marker-end="url(#m2-blue)" />
+  <path d="M 433 131 L 433 88 L 607 88 L 607 111" fill="none" stroke="var(--accent, #1976d2)" stroke-width="2" marker-end="url(#m2-blue)" />
+  <text x="520" y="81" font-size="13" font-weight="600" fill="var(--accent, #1976d2)" text-anchor="middle">ilink</text>
+
+  
+  <path d="M 276 217 L 395 217 L 395 157" fill="none" stroke="var(--danger, #d32f2f)" stroke-width="2" marker-end="url(#m2-red)" />
+  <path d="M 509 137 L 509 231 L 584 231" fill="none" stroke="var(--danger, #d32f2f)" stroke-width="2" marker-end="url(#m2-red)" />
+  <text x="546" y="222" font-size="13" font-weight="600" fill="var(--danger, #d32f2f)" text-anchor="middle">jlink</text>
+
+  
+  <path d="M 276 300 L 645 300 L 645 254" fill="none" stroke="var(--success, #2e7d32)" stroke-width="2" marker-end="url(#m2-green)" />
+  <path d="M 721 228 L 721 157" fill="none" stroke="var(--success, #2e7d32)" stroke-width="2" marker-end="url(#m2-green)" />
+  <text x="692" y="188" font-size="13" font-weight="600" fill="var(--success, #2e7d32)" text-anchor="middle">jlink</text>
+
+  
+  <text x="380" y="346" font-size="13" font-weight="700" fill="var(--danger, #d32f2f)" text-anchor="middle">
+    重点看 V1 (红线)：e1 中 1 在 jvex → 走 jlink；到 e3 中 1 变成 ivex → 看 ilink (^) 结束，度 = 2
+  </text>
+  <text x="380" y="366" font-size="13" fill="currentColor" opacity="0.75" text-anchor="middle">
+    每条无向边全表只存 1 个结点，删边只需改两处指针并 free 一次
+  </text>
+</svg>
+
+
+十字链表有向图，邻接多重无项图，
+
+
+#### 1. 写直达 + 非写分配（纠正你的“读 3 写 2” $\rightarrow$ 实际是 **读 1 写 2**！）
+| 操作 | 命中情况 | 具体动作 | 读主存 | 写主存 | 操作后该行内容 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| **1. 写 A** | 写缺失 | 非写分配：不调入 Cache，直接向主存写 A 的对应字 | $0$ | **$1$** | 空 |
+| **2. 写 A** | **依然写缺失！** | 因为第 1 步没调入 Cache！再次直接向主存写 A 的对应字 | $0$ | **$1$** | 空 |
+| **3. 读 B** | 读缺失 | 读缺失必须调入 Cache：从主存读整块 B 进 Cache（无旧块可换出） | **$1$** | $0$ | B（干净） |
+| **合计** | — | — | **读 $1$ 次** | **写 $2$ 次** | — |
+
+#### 2. 写回 + 写分配（你的直觉完全对！精确结果：**读 2 写 1**）
+| 操作         | 命中情况    | 具体动作                                               |     读主存     |     写主存     | 操作后该行内容  |
+| :--------- | :------ | :------------------------------------------------- | :---------: | :---------: | :------- |
+| **1. 写 A** | 写缺失     | 写分配：从主存**读整块 A**进 Cache；改 Cache 并置 `Dirty=1`（不写主存） |   **$1$**   |     $0$     | A（**脏**） |
+| **2. 写 A** | **写命中** | 直接修改 Cache 中的 A，保持 `Dirty=1`（完全不碰主存）               |     $0$     |     $0$     | A（**脏**） |
+| **3. 读 B** | 读缺失     | 该行被脏块 A 占用：先将**整块 A 写回主存**，再从主存**读整块 B** 进 Cache   |   **$1$**   |   **$1$**   | B（干净）    |
+| **合计**     | —       | —                                                  | **读 $2$ 次** | **写 $1$ 次** | —        |
+|            |         |                                                    |             |             |          |
+
+> **考场秒杀要点**：
+> 1. 看到**非写分配**，连续写同一个未在 Cache 中的块，**每一次都是写缺失**，每一次都只写主存、不读主存。
+> 2. 看到**写回**，只有当**脏块被替换出去**时，才触发写主存（写整块）。
+
+
+
+**HTTP/1.0 非持续**，1.1 持续
+
+https://www.bilibili.com/video/BV1o8BXY2EB8/?spm_id_from=333.337.search-card.all.click&vd_source=75bbed22d60140f515b7fda5f0bd532d
+
+[原图手推一次](app://obsidian.md/OS%E5%86%B7%E9%97%A8#%E6%88%90%E7%BB%84%E9%93%BE%E6%8E%A5%E6%B3%95)
+
+
+**条件变量（Condition Variable，管程里的概念）**，记录型信号量，才是有 value！记录 value 嘛！
+
+
+
+**双标志先检查**，破坏互斥，
+双标志后检查，**破坏空闲让进、有限等待（死锁/饥饿）**
+Peterson 变式，**flag[i]=true 和 turn=j 写反了**：**破坏互斥**，白设 turn 了，**while 里的 && 改成 ||**：**导致死锁！**
+> 
+
+
+
+![[_attachments/image/Pasted image 20261217162406.jpeg]]
+
+
+冻结 PC，冻结 IF/ID！
+
+**冻 PC 留第三条，冻 IF/ID 留第二条，塞气泡给 EX 顶替第二条**
+
+
 问“脏块写回次数”**，别去数谁踢了谁，直接盯死**被写入的数组
 注意不是读！
 
