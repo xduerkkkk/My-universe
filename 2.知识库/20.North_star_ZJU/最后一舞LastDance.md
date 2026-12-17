@@ -11,6 +11,13 @@ personal development **ranked first at** 65%, **followed by** salary level (
 
 # 数学
 
+形心看清楚算啥的，曲线，曲面，空间，对应的积分不同！
+
+选择题，碰到似然估计什么的，（其实不止），记得写好当前写的是 L ()？ln (L)？还是求导后的结果？
+
+
+![[_attachments/image/Pasted image 20261217113131.jpeg]]
+拼秩
 
 x 分之一积分，lnx，带绝对值！
 

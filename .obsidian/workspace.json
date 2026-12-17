@@ -252,11 +252,12 @@
               "title": "最后一舞LastDance"
             }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 275.78076171875
+    "width": 465.5653991699219
   },
   "right": {
     "id": "cd5b59e525c8c47a",
@@ -272,7 +273,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
+                "file": "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -369,8 +370,7 @@
               "title": "统计"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -399,8 +399,9 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "3682a8a8364fef4a",
+  "active": "dcd962f32cab020a",
   "lastOpenFiles": [
+    "_attachments/image/Pasted image 20261217113131.jpeg",
     "2.知识库/20.North_star_ZJU/LastOverCOme.md",
     "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
     "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
@@ -436,7 +437,6 @@
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/01反函数.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/01级数奇偶下标.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/01线面积分对称性.md",
-    "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/06卡片/二次型配方法原理.md",
     "2.知识库/20.North_star_ZJU/408救命",
     "_attachments/27 408押题整理/27 408押题文档-原文.pdf",
     "_attachments/27 408押题整理",
