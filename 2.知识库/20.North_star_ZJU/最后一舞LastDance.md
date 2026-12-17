@@ -11,6 +11,58 @@ personal development **ranked first at** 65%, **followed by** salary level (
 
 # 数学
 
+
+tan 的积分，-ln|cosx|
+
+![[_attachments/image/Pasted image 20261208111023.jpeg]]
+![[_attachments/image/Pasted image 20261210113306.jpeg]]
+
+
+
+* 极坐标面积：扇形微元 $\mathrm{d}S = \frac{1}{2}r^2\,\mathrm{d}\theta$
+  求心形线 $r = a(1 + \cos\theta)\ (a > 0)$ 所围成的图形的面积。
+
+1. **看范围与对称性**：$\cos\theta$ 是偶函数，所以图形关于极轴（$x$ 轴）对称。只需要算上半部分（$\theta$ 从 $0$ 到 $\pi$），再乘以 $2$。
+    
+2. **套扇形微元** $\mathrm{d}S = \frac{1}{2}r^2\,\mathrm{d}\theta$：
+    
+    $$S = 2 \int_{0}^{\pi} \frac{1}{2} a^2 (1 + \cos\theta)^2 \,\mathrm{d}\theta = a^2 \int_{0}^{\pi} (1 + 2\cos\theta + \cos^2\theta)\,\mathrm{d}\theta$$
+    
+3. **计算积分**（利用 $\int_0^\pi \cos\theta\,\mathrm{d}\theta = 0$，以及华里士公式 $\int_0^\pi \cos^2\theta\,\mathrm{d}\theta = \frac{\pi}{2}$）：
+    
+    $$S = a^2 \left( \pi + 0 + \frac{\pi}{2} \right) = \frac{3}{2}\pi a^2$$
+
+
+* 参数方程面积：直接对 $\int_{x_{\text{小}}}^{x_{\text{大}}} |y|\,\mathrm{d}x$ 做换元（下限对 $x_{\text{小}}$，上限对 $x_{\text{大}}$）
+* 旋转体侧面积：周长乘弧微分 $\mathrm{d}S = 2\pi R\,\mathrm{d}s$，其中 $\mathrm{d}s = \sqrt{(\mathrm{d}x)^2 + (\mathrm{d}y)^2}$
+
+ 旋转体侧面积
+
+**题目**：求半径为 $a$ 的上半圆周 $\begin{cases} x = a\cos t \\ y = a\sin t \end{cases}\ (0 \le t \le \pi)$ 绕 $x$ 轴旋转一周所得的球面面积。
+
+**解题步骤**：
+
+1. **确定旋转半径 $R$ 和弧微分 $\mathrm{d}s$**：
+    
+    - 绕 **$x$ 轴**旋转，曲线上任意一点到 $x$ 轴的距离（旋转半径）就是 $R = \vert{}y\vert{} = a\sin t$（在 $[0, \pi]$ 上恒非负）。
+        
+    - 算弧微分 $\mathrm{d}s$：
+        
+        $$\mathrm{d}x = -a\sin t\,\mathrm{d}t, \quad \mathrm{d}y = a\cos t\,\mathrm{d}t$$
+        
+        $$\mathrm{d}s = \sqrt{(\mathrm{d}x)^2 + (\mathrm{d}y)^2} = \sqrt{a^2\sin^2 t + a^2\cos^2 t}\,\mathrm{d}t = a\,\mathrm{d}t$$
+        
+2. **套周长乘弧微分** $\mathrm{d}S = 2\pi R\,\mathrm{d}s$：
+    
+    $$S = \int_{0}^{\pi} 2\pi (a\sin t) \cdot (a\,\mathrm{d}t) = 2\pi a^2 \int_{0}^{\pi} \sin t\,\mathrm{d}t$$
+    
+3. **计算积分**：
+    
+    $$S = 2\pi a^2 \big[ -\cos t \big]_{0}^{\pi} = 2\pi a^2 (1 - (-1)) = 4\pi a^2$$
+    
+
+> **避坑点**：记住旋转半径 $R$ 只看“绕谁转”——绕 $x$ 轴转 $R = \vert{}y\vert{}$，绕 $y$ 轴转 $R = \vert{}x\vert{}$，绕直线 $y = c$ 转 $R = \vert{}y - c\vert{}$。而且弧微分 $\mathrm{d}s$ 永远为正，所以积分限一定是**从小到大**积（如 $t$ 从 $0$ 到 $\pi$）。
+
 解方程算出来像 x=2y 的，咋检验呢，代 y=1，x=2，代原方程看一眼！
 ![[_attachments/image/Pasted image 20261217142717.jpeg]]
 
@@ -105,7 +157,186 @@ S (0) 等于 1！以及积分的时候注意
 
 # 408
 
+## OS
 
+检查用户 I/O 请求的合法性
+正是驱动程序干的
+
+记录型信号量，有记录**整数值 value** + 阻塞队列，就是常说的 PV，
+条件型很简单，那么只要调用 wait 必阻塞
+
+文件连续分配同样以块为单位，因此最后一块也有内部碎片；但它要求所有块相邻，空闲块被切碎后就会出现外部碎片
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 286" width="100%" role="img" aria-label="CPU用户态与内核态双向切换机制对比图">
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--danger, #dc2626)" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--success, #16a34a)" />
+    </marker>
+  </defs>
+
+  <text x="16" y="24" font-size="14" font-weight="bold" fill="currentColor">CPU 模式切换的两个方向：提权靠硬件自动，降权才靠特权指令</text>
+
+  
+  <rect x="270" y="42" width="200" height="42" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-width="1.5" />
+  <text x="370" y="68" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">用户态（目态）</text>
+
+  
+  <rect x="270" y="184" width="200" height="42" rx="8" fill="var(--accent, #2563eb)" fill-opacity="0.12" stroke="var(--accent, #2563eb)" stroke-width="1.6" />
+  <text x="370" y="210" font-size="14" font-weight="bold" text-anchor="middle" fill="var(--accent, #2563eb)">内核态（管态）</text>
+
+  
+  <rect x="16" y="94" width="244" height="82" rx="6" fill="var(--danger, #dc2626)" fill-opacity="0.08" stroke="var(--danger, #dc2626)" stroke-width="1.4" />
+  <text x="138" y="114" font-size="12" font-weight="bold" text-anchor="middle" fill="var(--danger, #dc2626)">提权：只能由【硬件】自动完成</text>
+  <text x="138" y="133" font-size="11" text-anchor="middle" fill="currentColor">中断 / 异常 / 陷入触发硬件隐指令</text>
+  <text x="138" y="150" font-size="11" text-anchor="middle" fill="currentColor">硬件直接置 PSW 为内核态</text>
+  <text x="138" y="167" font-size="11" font-weight="bold" text-anchor="middle" fill="var(--danger, #dc2626)">（此时在用户态，无权执行特权指令）</text>
+
+  <path d="M 270 63 L 138 63 L 138 92" fill="none" stroke="var(--danger, #dc2626)" stroke-width="1.6" marker-end="url(#arr-red)" />
+  <path d="M 138 176 L 138 205 L 268 205" fill="none" stroke="var(--danger, #dc2626)" stroke-width="1.6" marker-end="url(#arr-red)" />
+
+  
+  <rect x="480" y="94" width="244" height="82" rx="6" fill="var(--success, #16a34a)" fill-opacity="0.08" stroke="var(--success, #16a34a)" stroke-width="1.4" />
+  <text x="602" y="114" font-size="12" font-weight="bold" text-anchor="middle" fill="var(--success, #16a34a)">降权：OS【软件】执行特权指令</text>
+  <text x="602" y="133" font-size="11" text-anchor="middle" fill="currentColor">内核代码执行 IRET 等特权指令</text>
+  <text x="602" y="150" font-size="11" text-anchor="middle" fill="currentColor">主动修改 PSW 切回用户态</text>
+  <text x="602" y="167" font-size="11" font-weight="bold" text-anchor="middle" fill="var(--success, #16a34a)">（你记的“特权指令写 PSW”在这里）</text>
+
+  <path d="M 470 205 L 602 205 L 602 178" fill="none" stroke="var(--success, #16a34a)" stroke-width="1.6" marker-end="url(#arr-green)" />
+  <path d="M 602 94 L 602 63 L 472 63" fill="none" stroke="var(--success, #16a34a)" stroke-width="1.6" marker-end="url(#arr-green)" />
+
+  
+  <rect x="16" y="242" width="708" height="32" rx="5" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.1" />
+  <text x="370" y="262" font-size="12" font-weight="bold" text-anchor="middle" fill="currentColor">408 划界标准：硬件完成 = 未进程序前“中断隐指令”自动干；软件完成 = 进程序后由代码（含特权指令）干</text>
+</svg>
+
+| **主存页表状态**                | **TLB 中同虚页（相同 Tag + 组号）允许的状态**                           | **绝对不可能出现的状态**                              |
+| ------------------------- | -------------------------------------------------------- | ------------------------------------------- |
+| **`P = 0`**（不在内存）         | 不在 TLB 中；或在 TLB 中但 **`V = 0`**（此时 PPN 任意残留均可）            | **`V = 1`**（无论 PPN 是多少）                     |
+| **`P = 1, PPN = X`**（在内存） | 不在 TLB 中；或 **`V = 0`**（PPN 任意）；或 **`V = 1` 且 `PPN = X`** | **`V = 1` 且 `PPN ≠ X`**                     |
+| **未提及的其他虚页**（不同 Tag）      | `V = 0` 或 `V = 1` 均有可能                                   | 仅当单进程且明确“无页面共享”时，不可与已知 `P = 1` 的页共享同一 `PPN` |
+
+**磁盘初始化**本身就包含 3 个步骤：**① 低级格式化（物理格式化）→ ② 磁盘分区 → ③ 逻辑格式化**。它和“开机时的 OS 初始化”不是并列关系，而是完全不同阶段的事。
+ 把超级块、inode 区、空闲块位示图、根目录写入磁盘，这是**逻辑格式化**（磁盘初始化的第 3 步）
+开机重复的是**系统引导 + OS 在内存中的初始化**
+
+- PBR 引导程序在活动分区的文件系统中找到 **OS 内核（含初始化程序）**，将其从磁盘读入**内存**，然后把 CPU 控制权交给 OS 内核。
+
+ 在**内存**中分配并**填写中断向量表**，执行特权指令向 IDTR 写入向量表首地址；
+		
+- 初始化内存管理表（页表、空闲页框表）、进程表、就绪队列、系统打开文件表；
+	
+- 初始化设备驱动与硬件控制器；
+	
+- **挂载根文件系统**：把磁盘上早已存在的超级块、根目录 inode 等信息**读入内存**（是“读进内存”，不是“格式化重写磁盘”！）；
+	
+- 创建第一个进程，切换至用户态，开机完成。
+		
+
+
+
+动态分区没有内部碎片
+
+PV 操作模板与训练
+先 while 再检查，无法互斥，
+Peterson 的 flag 和 turn 颠倒，则无法互斥
+改成 turn 自己，不改 while（即 turn 方向改写错）无法互斥
+
+软件实现方法全部在 while () 死循环里空转（忙等），**全部【不满足】让权等待**！（其中只有 Peterson 算法满足前三条：空闲让进、忙则等待、有限等待）。
+
+PV 操作都是记录型信号量，
+
+同步，空忙线圈，
+死锁必要条件，请吃不逊
+
+> 看到选项里有 $O(m^2 n)$ 和 $O(m n^2)$ 时，千万别选错谁带平方！
+> 记住：**是在 $n$ 个【进程】里一轮轮回头找安全序列，所以是【进程数 $n$ 】带平方，资源种类 $m$ 只是一次性按列比对，是 1 次方，即 $O(m n^2)$！**
+
+
+在**系统开机初始化**（以及后续加载设备驱动）时，由 **OS 把各个中断服务程序的入口地址填入内存中的中断向量表**，并执行特权指令把表的首地址写入**中断向量表基址寄存器**（如 x86 的 IDTR）
+## CO
+
+ * 问 **MAR 位数** 或 **PC 位数** $\implies$ 严格由 **主存地址空间（最大可寻址范围）** 决定；
+
+**浮点数是否发生真正溢出，唯一取决于阶码是否溢出，不取决于尾数是否溢出**
+
+给你“尾数双符号位出现 01，说明浮点数已溢出”让你判断对错——**错！**
+
+出现 01. xxx 或 10. xxx
+只是“尾数溢出”，右规 1 次即可修复
+只有当刚才那一步**“阶码
+
+```
++1+1
+```
+
+”导致阶码超出了允许的最大范围（阶码上溢）**时，才算最终的浮点数溢出（触发溢出中断）。只要阶码没爆，整个结果就完全合法。
+
+![[_attachments/image/Pasted image 20261211160359.jpeg]]
+
+
+左规右规，是小数点不变，数字在移动! 左规可以多次，在加减法中，右规最多一次!
+
+
+Flash，小页读写，大块擦
+超标量处理器采用的是**动态多发射**，**硬件动态调度**
+**VLIW = 编译器静态调度**。
+
+## CN
+
+交换机是星，广域网路由器是网
+
+*问“该设备互连的网络，哪些层协议可以不同 / 必须相同？”**
+> >     *   **$< N$ 的层（设备工作层以下）：可以不同**（因为设备会把这些层拆了重装，从而屏蔽底层异构性）。
+> >     *   **$\ge N$ 的层（设备工作层及主机间的更高层）：必须相同**
+
+| **术语**      | **所属层次** | **标准最大值**            | **是否包含本层首部？**                           | **记忆锚点**                       |
+| ----------- | -------- | -------------------- | --------------------------------------- | ------------------------------ |
+| **以太网数据帧**  | 数据链路层    | **$1518\,\text{B}$** | **包含**（$14\text{B}$ 首部 $+ 4\text{B}$ 尾） | 完整物理帧（不含 $8\text{B}$ 前导码）      |
+| **MTU**     | 数据链路层    | **$1500\,\text{B}$** | **不包含** MAC 首尾                          | 链路层货箱内径 $=$ **IP 数据报总长**       |
+| **IP 数据报**  | 网络层      | **$1500\,\text{B}$** | **包含**（$20\text{B}$ IP 首部）              | 去掉 IP 首部后剩 $1480\,\text{B}$ 载荷 |
+| **TCP 报文段** | 传输层      | **$1480\,\text{B}$** | **包含**（$20\text{B}$ TCP 首部）             | 整个 TCP 单元的总长度                  |
+| **MSS**     | 传输层      | **$1460\,\text{B}$** | **不包含** TCP 首部                          | **特例！** 专指 TCP 的纯数据载荷上限        |
+|             |          |                      |                                         |                                |
+|             |          |                      |                                         |                                |
+
+
+
+
+IPV6，没分片，没校验和
+
+662N4，MTU 是 1500，有效载荷长度不含基本首部 40B（而 IPV4 含的）
+
+插 VLAN 的 Tag，插在源 MAC 地址（Source MAC）和类型字段（Type）之间。
+Access 端口，Trunk 端口
+
+![[_attachments/image/Pasted image 20261209160119.jpeg]]
+
+![[_attachments/image/Pasted image 20261209160123.jpeg]]
+**建堆是 O (n) 不是 O (n log n)**  
+堆排序 = O (n) 建堆 + n 次 O (log n) 删堆顶 = O (n log n)
+
+
+【比较次数】与初始序列的状态完全无关的，简单选择，折半插入
+
+**一堆乌龟选基友**
+堆，归并，选择，基数
+与初试序列无关
+
+希尔排序，一定记得，比如说 d=5，是 36, 21, 58, 12, 7, 21∗, 44, 90, 3, 15, 66  
+那是 36，再数 5 个，21* ，66 是和 36 一组的。我之前是从 36 数，36 还算了一个，以为 7 和 36 一组
+
+
+堆，**插入新元素**，
+- 沿途被它挤下来（往下挪了一格）的那些老父节点，**天然都比下面的老子孙小（小根堆）或大（大根堆），一步都不需要往下看、一次都不需要额外比较！**
+
+**删除堆顶 / 建初堆（向下调整 / 下坠 SiftDown）**：
+* **全场也只有【当前被调整的那 1 个元素】在沿着一条分支一路往下掉！**
+   * 沿途被它换上去的那个孩子，因为我们是先让“左孩子和右孩子 PK 了一次，挑出了**更小**的那个孩子”换上去当新爸爸的，所以换上去的那个孩子不仅比原来的小，还比另一个兄弟（以及另一个兄弟的所有后代）都小！所以**被换上去的孩子以及另一侧没动的分支，一次都不需要额外比较！**
+   * 所以：每往下掉 $1$ 层，**最多只发生 $2$ 次比较**（左孩子和右孩子比 $1$ 次 + 当前下坠元素和胜出的孩子比 $1$ 次；若该层只有 1 个左孩子，则只比 $1$ 次）。
+**“换下去之后还要继续往下比”，**在**“自底向上原地建初堆**的过程
 
 
 
@@ -128,6 +359,7 @@ RAID，0 无冗余，1 镜像，2 海明
 | **中 \(\rightarrow \) 前** | **从右往左** | 运算符  | **栈顶 \(>\) 当前** 弹栈    | 遇到 `)` 入栈；**最终结果要逆序** |
 | **后 \(\rightarrow \) 中** | 从左往右     | 操作数  | **后弹** 运算符 **先弹**     | 必要时加括号维持原优先级          |
 | **前 \(\rightarrow \) 中** | **从右往左** | 操作数  | **先弹** 运算符 **后弹**     | 不用逆序，最后栈底唯一元素即答案      |
+|                          |          |      |                       |                       |
 |                          |          |      |                       |                       |
 |                          |          |      |                       |                       |
 |                          |          |      |                       |                       |

@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797508406335-8uf69tkqp",
+  "providerId": "codex",
+  "title": "安排周六晚408考前复习，兼顾易卡知识点、大题和数学",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797508406378,
+  "updatedAt": 1797512187154,
+  "lastResponseAt": 1797512133169,
+  "sessionId": "01a283d9-b6f7-7120-b78a-d3072384b655",
+  "providerState": {
+    "threadId": "01a283d9-b6f7-7120-b78a-d3072384b655",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\17\\rollout-2026-12-17T19-53-38-01a283d9-b6f7-7120-b78a-d3072384b655.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
+  "usage": {
+    "inputTokens": 67605,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 65864,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 67605,
+    "percentage": 6,
+    "model": "gpt-6.3-astra"
+  }
+}
