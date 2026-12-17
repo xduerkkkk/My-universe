@@ -5,8 +5,20 @@
       "path": "2.知识库/20.North_star_ZJU/最后一舞LastDance.md"
     },
     {
+      "basename": "押题代码题",
+      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/押题代码题.md"
+    },
+    {
       "basename": "LastOverCOme",
       "path": "2.知识库/20.North_star_ZJU/LastOverCOme.md"
+    },
+    {
+      "basename": "408每日主动回忆-全量卡片",
+      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md"
+    },
+    {
+      "basename": "当前冲刺规划",
+      "path": "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md"
     },
     {
       "basename": "00自我梳理",
@@ -17,20 +29,12 @@
       "path": "2.知识库/20.North_star_ZJU/203.政治/分析题/01马原抄材料-考前启动卡.md"
     },
     {
-      "basename": "押题代码题",
-      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/押题代码题.md"
-    },
-    {
       "basename": "作文20天易错与表达训练",
       "path": "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文20天易错与表达训练.md"
     },
     {
       "basename": "考前必做",
       "path": "2.知识库/20.North_star_ZJU/408救命/考前必做.md"
-    },
-    {
-      "basename": "当前冲刺规划",
-      "path": "0.核心/00.规划(Plan)/2.当前项目/当前冲刺规划.md"
     },
     {
       "basename": "未命名",
@@ -195,10 +199,6 @@
     {
       "basename": "27 408押题整理-00总览",
       "path": "2.知识库/20.North_star_ZJU/202.计算机知识/27 408押题整理-00总览.md"
-    },
-    {
-      "basename": "氧气押题自测-00入口",
-      "path": "2.知识库/20.North_star_ZJU/202.计算机知识/氧气押题自测-00入口.md"
     }
   ],
   "omittedPaths": [
