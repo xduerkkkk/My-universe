@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797552182383-80jdh0t6j",
+  "providerId": "codex",
+  "title": "冲刺考研政治，集中复习今日重点",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797552182383,
+  "updatedAt": 1797552268610,
+  "lastResponseAt": 1797552232922,
+  "sessionId": "01a28675-9559-7a12-8d38-355a797dd700",
+  "providerState": {
+    "threadId": "01a28675-9559-7a12-8d38-355a797dd700",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\18\\rollout-2026-12-18T08-03-07-01a28675-9559-7a12-8d38-355a797dd700.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
+  "usage": {
+    "inputTokens": 15254,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 11090,
+    "contextWindow": 121600,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 15254,
+    "percentage": 13,
+    "model": "gpt-6.3-astra"
+  }
+}
