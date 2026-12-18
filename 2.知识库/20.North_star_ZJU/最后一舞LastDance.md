@@ -1,5 +1,47 @@
 
+# 政治
+
+土地革命是从根本上摧毁中国封建制度根基的社会大变革；
+游击战是“外线单独” + “大规模”
+
+新民主主义时期社会阶级构成：工农小民
+
+六六结合，七大飞跃，五六结合，改革飞跃
+第二次结合还没完成，不断持续
+
+红星冈本，
+- 红色武装割据井冈山
+
+趋于成熟：两党三论改造政府
+继续发展：两论两在一关于
+
+毛泽思想活的灵魂，是群主
+
+二大二反
+四大领导工农盟
+五大争取领导权
+
+![[_attachments/image/Pasted image 20261212221624.jpeg]]
+
+![[_attachments/image/Pasted image 20261212221640.jpeg]]
+
+
+![[_attachments/image/Pasted image 20261212224825.jpeg]]
+
+
+瓦窑堡解决党的政治路线问题
+
+
+
 # 英语
+。**in ... terms 是极高频固定搭配，意思是“从……角度来看 / 就……而言 / 在……层面上”**。
+
+`national`（**全国性的**），不是全球性，国际性！
+
+翻译注意，动名词的修饰，到底是修饰一个还是两个，A and B doing.... 
+一般来说，其实是 A 与 B 都 doingxx
+
+are urged to do 这种词，是被动语态，老是相成主动的
 
 fluctuate between A and B；
 show an overall upward trend；
@@ -7,6 +49,7 @@ rise from … to …；
 personal development **ranked first at** 65%, **followed by** salary level (53%) **and** company reputation (31%), **whereas** working environment **stood at only** 9%
 **strike a healthy balance between**
 
+consumption patterns；remain dominant
 
 
 # 数学
