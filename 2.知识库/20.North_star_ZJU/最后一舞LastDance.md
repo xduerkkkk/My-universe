@@ -34,23 +34,157 @@
 
 
 # 英语
-。**in ... terms 是极高频固定搭配，意思是“从……角度来看 / 就……而言 / 在……层面上”**。
 
-`national`（**全国性的**），不是全球性，国际性！
+**12月19日｜中午过做题提醒，下午只唤醒熟句。** 不翻原稿，不默写整篇，到点就停。
 
-翻译注意，动名词的修饰，到底是修饰一个还是两个，A and B doing.... 
-一般来说，其实是 A 与 B 都 doingxx
+[[#中午｜新题型|11:40 新题型]] · [[#翻译｜先弄清再重组|11:47 翻译]] · [[#阅读｜别替选项找理由|11:53 阅读]] · [[#完型｜只剩十分钟也正常|11:57 完型]]
 
-are urged to do 这种词，是被动语态，老是相成主动的
+[[#下午｜作文|13:10 作文]] · [[#进场前最后两分钟|13:38 收尾]]
 
-fluctuate between A and B；
-show an overall upward trend；
-rise from … to …；
-personal development **ranked first at** 65%, **followed by** salary level (53%) **and** company reputation (31%), **whereas** working environment **stood at only** 9%
-**strike a healthy balance between**
+## 中午｜新题型
 
-consumption patterns；remain dominant
+### 11:40—11:47　先主动猜，猜方向，不编答案
 
+圈转折、指代、并列、时间。**圈完追问：它究竟接谁？** 人名全称、首次介绍、抛出问题像开头，先标 `首？`，不是凭这一点定顺序。
+
+**七选五｜先读有空的正文，再通读选项＋简注。**
+
+1. 空旁留一个期待：缺例子？缺反面？缺数字？看不出来就走。别把“还不够”猜死成“后来停滞”。空后第一句只是举例，就再读一句。
+2. 选项保留英文路标＋中文动作，难分才写。`Rather：文本×背景→意义` 和 `Factors：身份→解读倾向`，不能都写成“背景”。全文都有的词只说明话题相同。
+3. 先填证据强的。**前面为什么接它？接了它，后面为什么这样说？** 剩两空都别扭，回查先前只接通一边的答案。
+
+**13年你刚刚自己推出来的五个空**：
+
+| 看到 | 脑子里追问 |
+|---|---|
+| Here, **too**, the problems are social. | 还有哪个例子也不只靠技术？气候变化→饥饿。不是泛泛说学界要改变。 |
+| **This** is a shame. | 什么事令人遗憾？学者不愿解决现实问题。`despite` 尽管，不是除了。 |
+| 说不关注现实，接着又说论文数涨了 | 怎么解释？**增长快但总数仍少**，`However`＋`these keywords`。 |
+| This is an **adequate amount**. | 前面缺资金数字。adequate 够用，inadequate 才是不足。 |
+| **That** should create more **collaborative** endeavors. | 什么措施能促成合作？`integrate` 把不同领域结合。A胜B靠这个，不靠 social scientists。 |
+
+再想一遍：`not → Rather → Such background`；`infer → further inferences → personal response → 各人理解不同`。只复现 clues 接不住后文。`another / too` 找前一个，`more / less` 找比较对象，`however` 说清转折在哪。
+
+**排序｜先读全部段落，含已知段。** 每段写 `[开头路标] 谁做什么 → 段尾留下什么`。先连小组：`two opposing trends → The first ... / Meanwhile ...`，`In one case → In another case`。再用中文大意过全文：没有倒叙信号，别让1799年的前史跑到1888年完工之后。局部顺，整体倒流，重看连接。
+
+**小标题｜读完本段自己起个短标题，再去找。** 这一段具体教我做什么？别选能罩住整篇的大词。若是接着回答问题，倒看上一段末尾的设问、First / Second。
+
+## 翻译｜先弄清再重组
+
+### 11:47—11:53　先用中文讲给人听，再回英文查漏
+
+**先读上下文，定领域和代词。** 长句先把修饰暂时拿开：到底是什么发生了变化？谁对谁做什么？再把修饰放回正确的位置。视线离开英文两秒，用中文讲一遍，顺译通顺就顺译，拧巴才拆。最后对原文，不要把解释写成概括。
+
+**昨晚练过的六个动作，读左边，心里说右边。**
+
+- `The extent to which ... varies considerably from one country to another.` → 变化的是**影响程度**。各国父母收入对孩子受教育机会的影响程度大不相同。不是各国父母收入不同。
+- `explain their findings in language that ordinary people can understand` → **用普通人听得懂的话**解释研究成果。in 接 explain，不是语言学发现。`A is partly responsible for B` → B 的部分原因在于 A。
+- `It was not until ... had fallen considerably that ...` → 过去只有少数人能获得这些知识。**直到**制书成本**大幅**下降，普通大众**才**有机会获得这些知识。
+- `What is often overlooked ... is the fact that ...` → 人们往往忽略了一个事实：能获取信息，**并不意味着**就能有效利用它。`not necessarily` 不一定；`not all` 并非所有。
+- `The growing demand for assistance of this kind ...` → 这类帮助 → 对这类帮助的需求 → **随着人们对这类帮助的需求不断增加**，许多图书馆开始提供新的服务。另起一句：过去，这些服务会被认为超出了图书馆的传统职责。`services` 不是设备。
+- `depends largely on the extent to which ... are willing to ...` → 主要取决于地方政府有多大意愿去了解所服务社区不断变化的需求。`willing` 愿不愿，不是能不能；`serve` 服务，别加“建设”。
+
+**最后扫一眼英文**：人名地名、时间数字、代词指谁？`by 1820` 到那时已经；`may also` 也可能；`the amount of time` 时长，不是大量；`are urged to` 是别人敦促他们。`A and B doing ...` 看语义决定修饰B还是两者，不机械认定。`in ... terms` 从……角度看；`national` 全国性的，不是全球性的。局部不会，先保住确定的主干和其他信息。
+
+## 阅读｜别替选项找理由
+
+### 11:53—11:57　原文凭什么支持它？
+
+- 第一题卡住继续读，第二题也卡就先浏览全文。边读边用一句中文概括：这段说了什么？为什么放这里？角色多就画 `谁 —动作／态度→ 谁`。引述不等于赞同，让步后看作者到底认同哪一部分。
+- **题干也有修饰。** 问 recently 为什么引发关注，长期存在的原因未必答题。选项逐一对主体、动作、对象、时间、范围、程度。特别看 `consciously / deliberately / seems / more`，尝试≠做到，不反对≠支持。
+- 二选一只看差别：原文支持的是哪个动作或限定？证据可跨句，推断可以做，**有没有偷加一个前提？** 给补贴鼓励乘公交 ≠ 居民已经少开车。
+- 例证题问作者拿它证明什么，不是复述例子。看前后论点和例内 `even`。观点题先认说话人。句意突然和全文打架却没转折，查主被动、否定、指代、比较方向。
+- **主旨／标题反推：如果真叫这个标题，文章应该怎么写？** 范围盖得住全文吗？褒贬对吗？安检排队是贯穿全文的问题，PreCheck只是后半篇的方案。
+
+## 完型｜只剩十分钟也正常
+
+### 11:57—12:00　以句子为单位读，以空为单位选
+
+**只剩10分钟是预想过的情形。** 不需要每空都确定。读完本句，先想缺什么意思；两项都通，顺势再读一句。不要把全文翻完才敢选，也别停在空格前。
+
+1. **搭配顺还要意思对**：旅人聚集交流是 meeting point；与政府出资对照是 privately，不是 regularly。先问在说来源、频率还是用途。
+2. **动词组个中文短句**：旅人面临风险 faced risks；系统识别威胁 recognizes threats。后面说加速选 faster，不是 earlier；绘图辨认建筑是 examine，不是 preserve。
+3. **连接词先说中文**：真有“因为前句，所以后句”吗？同时 Meanwhile、最后一项 Finally、推测 Perhaps。连续出现不等于因果。
+4. 熟搭配过眼：`prone to` 易遭受｜`off the coast` 近海｜`stock up on` 囤备｜`exposure to` 接触｜`view ... with ...` 以某种态度看待｜`marry into` 嫁入／成为某家族一员｜`show up` 出现｜`come down with` 患病｜`there is more to it` 没这么简单｜`see that` 看语境是看出还是确保。
+
+再花十秒能得到新信息吗？不能就暂选继续。连续几题没把握不等于全错。**有具体新证据才改，不看字母分布。** 给答题卡留足时间，核对题号、不漏涂。
+
+**12:00 停。吃饭、休息。下午直接从作文开始，不补中午没看完的。**
+
+---
+
+## 下午｜作文
+
+先看中文，遮住英文，在心里把句子接出来。卡住再看对应行，然后移开视线说一遍。
+
+### 13:10—13:20　小作文：写给谁？题目要我办哪几件事？
+
+**先圈任务动词。** 介绍活动＋邀请老师点评，就要写活动安排、请他点评、问能否来。只写活动很有意义，没写请他做什么，任务没完成。题目给的人名、时间、署名、字数优先。
+
+**书信／邮件（约100词）**：左上 `Dear Tom,` / `Dear Professor Smith,` / `Dear Sir or Madam,`。正文分段：来意 → 逐项回应 → 希望对方怎么做。右下 `Yours sincerely,` 换行 `Li Ming`；不知姓名可用 `Yours faithfully,`。朋友可用 `Best wishes,`。没要求不另写地址日期。
+
+**看左边，自己接最后一句。尤其分清我告诉他，还是我问他。**
+
+| 任务 | 可以直接写 |
+|---|---|
+| 给朋友建议＋好处 | You may consider joining a student club. Meeting the same group each week will help you make friends. I hope you will find these suggestions helpful. |
+| 给负责人提建议 | It would be highly beneficial if you could extend the library’s opening hours. I hope you will take my suggestions into consideration. |
+| **回复、介绍** | **I hope these details help.** Please feel free to contact me if you have any further questions. 别写 suggestions。 |
+| 询问／请求 | I would appreciate it if you could provide me with further information about the event. |
+| 邀请＋确认 | We would be honored if you could comment on the speeches. I would appreciate it if you could confirm your availability. |
+| 感谢＋邀请 | Had it not been for your guidance, I could never have given the presentation with such confidence. 再写邀请，结尾问能否来。 |
+| 道歉＋改约 | I wonder if we could reschedule our meeting for next Monday afternoon. Please let me know whether this works for you. I apologize again for any inconvenience caused. |
+| 申请／推荐 | I am writing to apply for the position of student assistant. 接一次相关经历。I hope you will take my **application** into consideration. 推荐别人换 **recommendation**；推荐书用 I hope you will enjoy it as much as I did. |
+
+**通知**：`NOTICE` 居中，日期靠右，正文，右下写发布单位。没有 Dear / Yours。招志愿者 ≠ 请大家来观看。下面是填信息的顺序，按题目增删：
+
+> The Student Union is recruiting volunteers for Chinese Culture Week, which will take place at the Student Activity Center from January 8 to 10.
+>
+> Volunteers will welcome international students and guide them to the workshops. Applicants should be able to communicate in English and be available for at least one afternoon during the event.
+>
+> If you are interested, please send a brief introduction and your available dates to the Student Union by December 28.
+
+- **活动时间地点**：The event will be held **in the school lecture hall at 2:00 p.m. next Friday**. 不加 on。礼堂 `the school auditorium / the main hall`；教室 `in Room 201`；集合 `at the school gate`；`on campus`；`online`。
+- **动作**：serve as a judge / share your experience / answer questions / hand out materials / bring your student ID card / arrive ten minutes early。
+- **会议纪要**：`Minutes of the Meeting` → Date / Time / Venue / Participants → The meeting was held to discuss ... / It was decided that ... 记已发生的讨论，不写成预告。
+- **自己的老错**：`would appreciate it if`（没有 be）｜`to be held`｜`take part in / engage in`｜`look forward to hearing`｜`be conducive to developing`。
+
+### 13:20—13:34　大作文：先看题目让写什么，再调熟句
+
+按练过的 **160—200词**，三段。先用中文回答：画面／数据里最重要的变化是什么？我准备解释什么？最后建议谁做什么？题目另有要求就跟题走。
+
+**第一段｜六种开头，找回第一行。**
+
+1. **单图**：Vividly depicted in the cartoon **is** a thought-provoking scene: a father is sitting beside his son while staring intently at his smartphone. 点题：Simple as the drawing appears, it **warns us against** neglecting family members due to excessive reliance on smartphones.
+2. **双图**：真对立才写 `is a sharp contrast between ...`，再接 `In the first picture, ... whereas in the second one, ...`。奶奶教、孩子再传给同学是先后：Vividly depicted in the two pictures **are two heartwarming scenes**. 之后用 Later / In the second picture。点题：They highlight the vital importance of passing on traditional Chinese art.
+3. **静态排名**：Vividly illustrated in the bar chart **are** the main factors influencing graduates’ job choices. Specifically, personal development **ranked first at** 65%, **followed by** salary level (53%) and company reputation (31%), **whereas** working environment **stood at only** 9%. 多选别硬凑100%。
+4. **图画＋图表**：先写画面，再接 Meanwhile, the chart below it clearly shows that the number of returning overseas students **rose from** 134,800 in 2010 **to** 600,000 in 2019. 看清万、人、比例；用人数就别再加万。
+5. **双图表**：The share of online sales rose from 5% to 20%, **whereas that of** offline sales declined from 95% to 80%. Offline sales **remained dominant**. 线上增加15个百分点，不是15%。消费模式 `consumption patterns`；有波动写 `fluctuate between A and B / show an overall upward trend`，不说一路上涨。
+6. **文字材料**：Vividly illustrated in the passage is a thought-provoking dilemma in higher education: four students completed a joint assignment, yet their teacher struggled to evaluate each student’s contribution fairly. 接具体问题：统一给分可能掩盖个人差异。不要写成看图。
+
+**第二段｜只选一条，把中间那步道理讲出来。**
+
+- **母板1　成长与方法**：遇到难题 → 逃避为什么不行 → 改方法怎么起效。When confronted with daunting challenges, blindly seeking an easy way out will only trap us in stagnation and self-doubt. Conversely, by facing setbacks, we can accumulate valuable experience, reflect on our mistakes and adjust our learning strategies. 想起纸桥：先看哪里塌，再改折法。
+- **母板2　解释现象**：Actually, there is a growing consensus that traditional arts **serve as the cornerstone of** Chinese culture. **Several primary factors account for this encouraging phenomenon. For one thing, with the rapid improvement of living standards,** young people are increasingly pursuing spiritual enrichment rather than merely material wealth. **For another, beyond** enriching people’s leisure time and strengthening social bonds, learning traditional arts **can also** foster cultural confidence. 换题先换原因：继续教育→岗位要求变了→更新技能；运动→缓解压力；无障碍→让更多人独立出行。别给负面现象套 encouraging。
+- **母板3　两面与取舍**：**Granted,** popular majors often bring better job prospects and higher salaries. **However,** blindly chasing trends without real interest may undermine our motivation. **Conversely,** pursuing a field we love helps us sustain motivation and unlock our full potential. **Were it not for** genuine interest, **it would be difficult to** achieve lasting success. 数字服务同理：承认便利，再说谁被落下，最后保留人工窗口。
+
+**第三段｜具体做法＋回扣。** Taking all these factors into consideration, it is imperative that concrete measures should be taken to **preserve our cultural heritage and integrate it into modern life**. Only in this way **can we** keep our traditions alive. 个人取舍换成 `we university students should strike a healthy balance between market demand and personal interest`。想不起倒装就写普通句。
+
+### 13:34—13:38　闭眼接句，收笔检查
+
+心里各接一次：回复详情怎么收？老师确认出席？双图先后还是对立？排名第二怎么接？最后谁具体做什么？卡住只回看对应一行。
+
+**卷面**：左边齐，段首缩进一致，字母主体落在同一条线上，词间留约一个小写 o。右边自然参差，写不下整词换行，不临时放大字体。错词一线划掉。最后看署名、单复数、时态、单位和题干任务。
+
+## 进场前最后两分钟
+
+**13:38—13:40｜只念下面五句，然后合上。**
+
+- 作文：题目交代的事做完了没有？结尾别串题。
+- 阅读：这一步是原文说的，还是我替它补的？
+- 新题型：先主动猜方向。前面为什么接它，后面为什么接得下去？
+- 翻译：什么在变？谁做什么？用中文说清，再查有没有少说或多说。
+- 完型：不确定也能往下走。做眼前这题，不在考场上估分。
 
 # 数学
 
