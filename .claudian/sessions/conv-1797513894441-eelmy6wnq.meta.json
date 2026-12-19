@@ -4,8 +4,8 @@
   "title": "分类整理数学错题，合并《数学杜绝粗心》为考前复习笔记",
   "titleGenerationStatus": "success",
   "createdAt": 1797513894454,
-  "updatedAt": 1797572815608,
-  "lastResponseAt": 1797515552344,
+  "updatedAt": 1797671505835,
+  "lastResponseAt": 1797671505835,
   "sessionId": "01a2842d-7356-73d1-924b-1014bce69737",
   "providerState": {
     "threadId": "01a2842d-7356-73d1-924b-1014bce69737",
@@ -14,12 +14,12 @@
   },
   "currentNote": "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学杜绝粗心.md",
   "usage": {
-    "inputTokens": 45038,
+    "inputTokens": 46711,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 43264,
+    "cacheReadInputTokens": 45119,
     "contextWindow": 1216000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 45038,
+    "contextTokens": 46711,
     "percentage": 4,
     "model": "gpt-6.3-astra"
   }
