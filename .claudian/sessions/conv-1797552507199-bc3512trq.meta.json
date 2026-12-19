@@ -4,8 +4,8 @@
   "title": "规划今日考研政治冲刺：大题抄材料实战、必背语料与选择题复习",
   "titleGenerationStatus": "success",
   "createdAt": 1797552507199,
-  "updatedAt": 1797602178147,
-  "lastResponseAt": 1797602178147,
+  "updatedAt": 1797651848241,
+  "lastResponseAt": 1797651848241,
   "sessionId": "01a2867a-952b-7321-81f3-691236be4c3d",
   "providerState": {
     "threadId": "01a2867a-952b-7321-81f3-691236be4c3d",
@@ -14,12 +14,12 @@
   },
   "currentNote": "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
   "usage": {
-    "inputTokens": 154544,
+    "inputTokens": 161943,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 150476,
+    "cacheReadInputTokens": 156160,
     "contextWindow": 1216000,
     "contextWindowIsAuthoritative": true,
-    "contextTokens": 154544,
+    "contextTokens": 161943,
     "percentage": 13,
     "model": "gpt-6.3-astra"
   }

@@ -136,21 +136,21 @@
             }
           },
           {
-            "id": "a927ffeee1deaf42",
+            "id": "ea726c1cb03769ef",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/203.政治/史纲十天理解复习/自己梳理.md",
+                "file": "2.知识库/20.North_star_ZJU/203.政治/史纲十天理解复习/01 1840—1901 救亡为什么接连失败.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "自己梳理"
+              "title": "01 1840—1901 救亡为什么接连失败"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -232,12 +232,11 @@
               "title": "Claudian"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 579.2884521484375
+    "width": 558.611572265625
   },
   "right": {
     "id": "cd5b59e525c8c47a",
@@ -253,7 +252,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
+                "file": "2.知识库/20.North_star_ZJU/200.英语积累/03作文/小作文背诵.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -369,11 +368,13 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "dcd962f32cab020a",
+  "active": "e455915b31462372",
   "lastOpenFiles": [
-    "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
+    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/大作文模板.md",
+    "2.知识库/20.North_star_ZJU/203.政治/史纲十天理解复习/01 1840—1901 救亡为什么接连失败.md",
     "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
     "2.知识库/20.North_star_ZJU/203.政治/史纲十天理解复习/自己梳理.md",
+    "2.知识库/20.North_star_ZJU/203.政治/分析题/00自我梳理.md",
     "_attachments/image/Pasted image 20261218222122.jpeg",
     "_attachments/image/Pasted image 20261218221315.jpeg",
     "_attachments/image/Pasted image 20261218220404.jpeg",
@@ -383,7 +384,6 @@
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学考前逐日包-12月9日至20日.md",
     "2.知识库/20.North_star_ZJU/LastOverCOme.md",
     "2.知识库/20.North_star_ZJU/200.英语积累/03作文/作文20天易错与表达训练.md",
-    "2.知识库/20.North_star_ZJU/200.英语积累/03作文/大作文模板.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/00数学记忆.md",
     "2.知识库/20.North_star_ZJU/周六晚408一小时.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/01计算机记忆.md",

@@ -213,6 +213,7 @@
 
 **最后扫一眼英文**：人名地名、时间数字、代词指谁？`by 1820` 到那时已经；`may also` 也可能；`the amount of time` 时长，不是大量；`are urged to` 是别人敦促他们。`A and B doing ...` 看语义决定修饰B还是两者，不机械认定。`in ... terms` 从……角度看；`national` 全国性的，不是全球性的。局部不会，先保住确定的主干和其他信息。
 
+
 ## 阅读｜别替选项找理由
 
 ### 11:53—11:57　原文凭什么支持它？
@@ -252,16 +253,16 @@
 
 **看左边，自己接最后一句。尤其分清我告诉他，还是我问他。**
 
-| 任务 | 可以直接写 |
-|---|---|
-| 给朋友建议＋好处 | You may consider joining a student club. Meeting the same group each week will help you make friends. I hope you will find these suggestions helpful. |
-| 给负责人提建议 | It would be highly beneficial if you could extend the library’s opening hours. I hope you will take my suggestions into consideration. |
-| **回复、介绍** | **I hope these details help.** Please feel free to contact me if you have any further questions. 别写 suggestions。 |
-| 询问／请求 | I would appreciate it if you could provide me with further information about the event. |
-| 邀请＋确认 | We would be honored if you could comment on the speeches. I would appreciate it if you could confirm your availability. |
-| 感谢＋邀请 | Had it not been for your guidance, I could never have given the presentation with such confidence. 再写邀请，结尾问能否来。 |
-| 道歉＋改约 | I wonder if we could reschedule our meeting for next Monday afternoon. Please let me know whether this works for you. I apologize again for any inconvenience caused. |
-| 申请／推荐 | I am writing to apply for the position of student assistant. 接一次相关经历。I hope you will take my **application** into consideration. 推荐别人换 **recommendation**；推荐书用 I hope you will enjoy it as much as I did. |
+| 任务        | 可以直接写                                                                                                                                                                                                     |     |
+| --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| 给朋友建议＋好处  | You may consider joining a student club. Meeting the same group each week will help you make friends. I hope you will find these suggestions helpful.                                                     |     |
+| 给负责人提建议   | It would be highly beneficial if you could extend the library’s opening hours. I hope you will take my suggestions into consideration.                                                                    |     |
+| **回复、介绍** | **I hope these details help.** Please feel free to contact me if you have any further questions. 别写 suggestions。                                                                                          |     |
+| 询问／请求     | I would appreciate it if you could provide me with further information about the event.                                                                                                                   |     |
+| 邀请＋确认     | We would be honored if you could comment on the speeches. I would appreciate it if you could confirm your availability.                                                                                   |     |
+| 感谢＋邀请     | Had it not been for your guidance, I could never have given the presentation with such confidence. 再写邀请，结尾问能否来。                                                                                           |     |
+| 道歉＋改约     | I wonder if we could reschedule our meeting for next Monday afternoon. Please let me know whether this works for you. I apologize again for any inconvenience caused.                                     |     |
+| 申请／推荐     | I am writing to apply for the position of student assistant. 接一次相关经历。I hope you will take my **application** into consideration. 推荐别人换 **recommendation**；推荐书用 I hope you will enjoy it as much as I did. |     |
 
 **通知**：`NOTICE` 居中，日期靠右，正文，右下写发布单位。没有 Dear / Yours。招志愿者 ≠ 请大家来观看。下面是填信息的顺序，按题目增删：
 
