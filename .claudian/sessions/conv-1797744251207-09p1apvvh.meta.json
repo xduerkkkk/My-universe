@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797744251207-09p1apvvh",
+  "providerId": "codex",
+  "title": "用大白话讲清考场上如何一步步想出解题思路，不看代码",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797744251207,
+  "updatedAt": 1797744427991,
+  "lastResponseAt": 1797744427991,
+  "sessionId": "01a291e8-5220-76f0-a45c-a4d49907a091",
+  "providerState": {
+    "threadId": "01a291e8-5220-76f0-a45c-a4d49907a091",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\20\\rollout-2026-12-20T13-24-16-01a291e8-5220-76f0-a45c-a4d49907a091.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/押题代码题.md",
+  "usage": {
+    "inputTokens": 15799,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 11131,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 15799,
+    "percentage": 1,
+    "model": "gpt-6.3-astra"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "conv-1797744398279-svh5lp32l",
+  "providerId": "claude",
+  "title": "Debug exam problem-solving approach",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797744398279,
+  "updatedAt": 1797746482034,
+  "lastResponseAt": 1797746482034,
+  "sessionId": "0095998f-1c33-4b09-a667-318fd1eb6454",
+  "providerState": {
+    "providerSessionId": "0095998f-1c33-4b09-a667-318fd1eb6454"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/押题代码题.md",
+  "usage": {
+    "model": "sonnet[1m]",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 1000000,
+    "contextTokens": 0,
+    "percentage": 0
+  }
+}

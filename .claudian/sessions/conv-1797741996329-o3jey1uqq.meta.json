@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797741996329-o3jey1uqq",
+  "providerId": "codex",
+  "title": "速览所有题目的解题思路和代码要点",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797741996330,
+  "updatedAt": 1797744364368,
+  "lastResponseAt": 1797744364368,
+  "sessionId": "01a291c5-eb00-7020-a7fa-d4adf2d697f0",
+  "providerState": {
+    "threadId": "01a291c5-eb00-7020-a7fa-d4adf2d697f0",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\20\\rollout-2026-12-20T12-46-41-01a291c5-eb00-7020-a7fa-d4adf2d697f0.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/押题代码题.md",
+  "usage": {
+    "inputTokens": 18216,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 16068,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 18216,
+    "percentage": 1,
+    "model": "gpt-6.3-astra"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797744445150-0pcxbw2u2",
+  "providerId": "codex",
+  "title": "不用代码，逐步讲清考场上如何想出解题思路",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797744445150,
+  "updatedAt": 1797744553390,
+  "lastResponseAt": 1797744553390,
+  "sessionId": "01a291eb-47bf-7ba3-be6b-4d20b12f4efa",
+  "providerState": {
+    "threadId": "01a291eb-47bf-7ba3-be6b-4d20b12f4efa",
+    "sessionFilePath": "C:\\Users\\kkkkkk\\.codex\\sessions\\2026\\12\\20\\rollout-2026-12-20T13-27-30-01a291eb-47bf-7ba3-be6b-4d20b12f4efa.jsonl",
+    "transcriptRootPath": "C:\\Users\\kkkkkk\\.codex\\sessions"
+  },
+  "currentNote": "2.知识库/20.North_star_ZJU/202.计算机知识/05数据结构/押题代码题.md",
+  "usage": {
+    "inputTokens": 16457,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 10653,
+    "contextWindow": 1216000,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 16457,
+    "percentage": 1,
+    "model": "gpt-6.3-astra"
+  }
+}
