@@ -102,7 +102,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -189,7 +189,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 719.59619140625
+    "width": 468.51922607421875
   },
   "right": {
     "id": "cd5b59e525c8c47a",
@@ -205,7 +205,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.知识库/20.North_star_ZJU/周六晚408一小时.md",
+                "file": "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学杜绝粗心.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -321,10 +321,10 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "2e932e256378a3bb",
+  "active": "3b142d1203dde10e",
   "lastOpenFiles": [
-    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
     "2.知识库/20.North_star_ZJU/周六晚408一小时.md",
+    "2.知识库/20.North_star_ZJU/最后一舞LastDance.md",
     "2.知识库/20.North_star_ZJU/201.数学/04真题阶段/数学杜绝粗心.md",
     "2.知识库/20.North_star_ZJU/202.计算机知识/07真题阶段/408每日主动回忆-全量卡片.md",
     "2.知识库/20.North_star_ZJU/203.政治/史纲十天理解复习/01 1840—1901 救亡为什么接连失败.md",
